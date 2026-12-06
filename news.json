@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T03:15+00:00",
+ "stand": "2026-12-06T13:30+00:00",
  "anzahl": 97,
  "gewerke": [
   "Alle Gewerke",
@@ -33,13 +33,6 @@
  ],
  "fristen": [
   {
-   "titel": "Asbest-Arbeiten: Neuer Genehmigungsbedarf ab Dezember 2026",
-   "link": "https://allgemeinebauzeitung.de/asbest-arbeiten-genehmigungsbedarf-dezember-2026/",
-   "quelle": "Allgemeine Bauzeitung",
-   "frist": "2026-12-20",
-   "tun": "Beantrage die Genehmigung rechtzeitig vor Projektstart, um Baustopps zu vermeiden."
-  },
-  {
    "titel": "Anmeldung zu Gesellen- und Abschlussprüfungen",
    "link": "https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-saarland/anmeldung-zu-gesellen-und-abschlusspruefungen",
    "quelle": "handwerksblatt",
@@ -56,21 +49,22 @@
  ],
  "news": [
   {
-   "titel": "Semimobile Holz-Batteriestation für Baustellen und Veranstaltungen",
-   "link": "https://allgemeinebauzeitung.de/semimobile-holz-batteriestation-baustelle-vereinigung/",
-   "quelle": "Allgemeine Bauzeitung",
-   "bereich": "Bau",
-   "datum": "2026-12-05T12:00:00+00:00",
+   "titel": "Opel Combo Cargo Electric: \"Beschleunigt schnell, aber ohne Dachträger fehlt Platz für die Leiter\"",
+   "link": "https://www.handwerk-magazin.de/opel-combo-cargo-electric-beschleunigt-schnell-aber-ohne-dachtraeger-fehlt-der-platz-fuer-die-leiter-353250/",
+   "quelle": "handwerk magazin",
+   "bereich": "Handwerk",
+   "datum": "2026-12-06T09:00:00+00:00",
    "gewerke": [
-    "Alle Gewerke"
+    "Dachdecker",
+    "Photovoltaik/Solartechnik"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
+    "Monteur/Facharbeiter"
    ],
-   "thema": "Normen & Technik",
-   "was": "Mobile Stromversorgung ohne Netzanschluss wird für Baustellen und Außeneinsätze praktikabler.",
-   "tun": "Prüfe Einsatzmöglichkeiten für netzferne Baustellen.",
+   "thema": "Markt",
+   "was": "E-Transporter können für kleine Einsätze reichen, aber Zuladung und Dachträger-Optionen vorab prüfen.",
+   "tun": "Teste Reichweite und Zuladung vor der Anschaffung im eigenen Betrieb.",
    "frist": null,
    "gewicht": 1
   },
@@ -357,22 +351,25 @@
    "gewicht": 2
   },
   {
-   "titel": "Deutscher Mittelstand zeigt Umsatzwachstum im Oktober",
-   "link": "https://allgemeinebauzeitung.de/deutscher-mittelstand-umsatzwachstum-bericht/",
+   "titel": "Kärcher IVM 40/24-2 H ACD LP: Sauggerät für hochgefährliche Stäube",
+   "link": "https://allgemeinebauzeitung.de/kaercher-ivm-4024-2-h-acd-lp-staube-sauggeraet-hochgefaehrlich/",
    "quelle": "Allgemeine Bauzeitung",
    "bereich": "Bau",
-   "datum": "2026-12-05T07:00:00+00:00",
+   "datum": "2026-12-06T12:00:00+00:00",
    "gewerke": [
-    "Alle Gewerke"
+    "Hochbau/Rohbau",
+    "Innenausbau/Trockenbau",
+    "Dachdecker"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung"
+    "Inhaber/Geschäftsführung",
+    "Monteur/Facharbeiter"
    ],
-   "thema": "Markt",
-   "was": "Kleinstbetriebe wachsen, kleinere Unternehmen bauen Personal ab – Branchentrend zur Konsolidierung.",
-   "tun": "",
+   "thema": "Arbeitsschutz",
+   "was": "Für Arbeiten mit gesundheitsgefährdenden Feinstäuben braucht es H-Klasse-Sauger, sonst drohen Gesundheitsrisiken und Bußgelder.",
+   "tun": "Prüfe, ob eure Sauger die H-Klasse für euren Staubtyp erfüllen.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 2
   },
   {
    "titel": "Einigung beim EEG 2027 vertagt?",
@@ -564,24 +561,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Plötzlich Chefin: Was wir von Larissa Zeichhardts Nachfolge lernen",
-   "link": "https://www.handwerk-magazin.de/ueber-nacht-die-nachfolge-regeln-was-betriebe-aus-dem-fall-larissa-zeichardt-lernen-koennen-353685/",
-   "quelle": "handwerk magazin",
-   "bereich": "Handwerk",
-   "datum": "2026-12-03T08:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Ohne Notfallordner steht der Betrieb bei plötzlichem Ausfall der Chefin oder des Chefs schnell still.",
-   "tun": "Lege einen Notfallordner mit Vollmachten und Zugängen an.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
    "titel": "Unklarheiten in der Baubeschreibung gehen zu Lasten des Bauträgers!",
    "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318031",
    "quelle": "IBR-Online",
@@ -603,24 +582,6 @@
    "gewicht": 2
   },
   {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Bundeskabinett beschließt Reform der Unterschwellenvergabeordnung zum 01.07.2027",
    "link": "https://vergabeblog.de/2026-12-03/bundeskabinett-beschliess-reform-der-unterschwellenvergabeordnung-zum-01-07-2027/",
    "quelle": "vergabeblog",
@@ -638,6 +599,24 @@
    "tun": "Verfolge die Reform und passe Vergabeunterlagen rechtzeitig an.",
    "frist": "2027-07-01",
    "gewicht": 2
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Starre Abstandhalter: Warum Franz Freundorfer das Gespräch mit Roland Rottler suchte",
@@ -659,25 +638,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Netto eröffnet weltweit ersten Supermarkt aus dem 3D-Betondrucker in Neubulach",
-   "link": "https://www.bauhandwerk.de/news/netto-eroeffnet-weltweit-ersten-supermarkt-aus-dem-3d-betondrucker-in-neubulach-4457646.html",
-   "quelle": "bauhandwerk",
-   "bereich": "Bau",
-   "datum": "2026-12-01T10:05:53+00:00",
-   "gewerke": [
-    "Hochbau/Rohbau"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Normen & Technik",
-   "was": "3D-Betondruck erreicht die Baupraxis und könnte künftig Rohbauprozesse verändern.",
-   "tun": "Beobachte die Entwicklung als mögliche Zukunftstechnik.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
    "titel": "Governance: Unternehmen definieren Grenzen für KI-Agenten",
    "link": "https://www.mittelstandswiki.de/2026/11/governance-unternehmen-definieren-grenzen-fuer-ki-agenten/",
    "quelle": "Mittelstandswiki",
@@ -695,24 +655,6 @@
    "tun": "Definiere klare Grenzen und Prozesse für den Einsatz von KI-Agenten.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Metallschrotte - BDG-Studie",
@@ -753,23 +695,42 @@
    "gewicht": 2
   },
   {
-   "titel": "Diebstahl und Vandalismus auf Baustellen effektiv verhindern",
-   "link": "https://allgemeinebauzeitung.de/baustellen-diebstahl-vandalismus-schutzkonzept-pid360/",
-   "quelle": "Allgemeine Bauzeitung",
-   "bereich": "Bau",
-   "datum": "2026-12-04T09:00:00+00:00",
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
+   "titel": "Modellbasierte Planung für komplexe Talbrücken",
+   "link": "https://allgemeinebauzeitung.de/talbruecken-modellbasierte-planung-pfeilergeometrie-schalung-digital-fertigung/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-06T07:00:00+00:00",
+   "gewerke": [
+    "Tiefbau",
+    "Architektur/Planung"
    ],
-   "thema": "Arbeitsschutz",
-   "was": "Teure Geräte und Technik auf Baustellen sind im Dunkeln besonders diebstahlgefährdet, Schutzkonzepte sparen Kosten.",
-   "tun": "Prüfe Absicherung und Versicherungsschutz deiner Baustellen jetzt vor der dunklen Jahreszeit.",
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "KI & Digitales",
+   "was": "Digitale Modelle und 3D-Druck-Schalung zeigen, wie komplexe Geometrien im Brückenbau effizienter umgesetzt werden können.",
+   "tun": "Prüfe, ob BIM-Methoden für eure komplexen Projekte Zeit sparen können.",
    "frist": null,
-   "gewicht": 2
+   "gewicht": 1
   },
   {
    "titel": "Verpackungsverordnung: Bevollmächtigten-Pflicht vorerst verschoben",
@@ -791,24 +752,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Qualifizierung für die Energetische Inspektion von Klima- und Lüftungsanlagen",
    "link": "https://www.shk-profi.de/news/qualifizierung-fuer-die-energetische-inspektion-von-klima-und-lueftungsanlagen-4460173.html",
    "quelle": "SHK-Profi",
@@ -827,6 +770,42 @@
    "tun": "Melde Mitarbeiter frühzeitig für die Qualifizierung an.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Plötzlich Chefin: Was wir von Larissa Zeichhardts Nachfolge lernen",
+   "link": "https://www.handwerk-magazin.de/ueber-nacht-die-nachfolge-regeln-was-betriebe-aus-dem-fall-larissa-zeichardt-lernen-koennen-353685/",
+   "quelle": "handwerk magazin",
+   "bereich": "Handwerk",
+   "datum": "2026-12-03T08:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Ohne Notfallordner steht der Betrieb bei plötzlichem Ausfall der Chefin oder des Chefs schnell still.",
+   "tun": "Lege einen Notfallordner mit Vollmachten und Zugängen an.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Bauschutt ist (zu entsorgender) Abfall!",
@@ -887,24 +866,6 @@
    "gewicht": 2
   },
   {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Ersatzteile schneller finden und bestellen",
    "link": "https://www.kka-online.info/news/ersatzteile-schneller-finden-und-bestellen-4459540.html",
    "quelle": "KKA",
@@ -924,6 +885,24 @@
    "gewicht": 1
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "ABB plant Übernahme von Ziehl-Abegg",
    "link": "https://kaelte-luft-klima.de/branche-und-markt/abb-plant-uebernahme-von-ziehl-abegg",
    "quelle": "Kälte Luft Klima",
@@ -940,6 +919,25 @@
    "thema": "Markt",
    "was": "Übernahme kann Preise, Lieferketten und Ersatzteilverfügbarkeit bei Ventilatoren/Motoren beeinflussen.",
    "tun": "Beobachte Preis- und Lieferentwicklung bei Ziehl-Abegg-Produkten.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
+   "titel": "Netto eröffnet weltweit ersten Supermarkt aus dem 3D-Betondrucker in Neubulach",
+   "link": "https://www.bauhandwerk.de/news/netto-eroeffnet-weltweit-ersten-supermarkt-aus-dem-3d-betondrucker-in-neubulach-4457646.html",
+   "quelle": "bauhandwerk",
+   "bereich": "Bau",
+   "datum": "2026-12-01T10:05:53+00:00",
+   "gewerke": [
+    "Hochbau/Rohbau"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "3D-Betondruck erreicht die Baupraxis und könnte künftig Rohbauprozesse verändern.",
+   "tun": "Beobachte die Entwicklung als mögliche Zukunftstechnik.",
    "frist": null,
    "gewicht": 1
   },
@@ -963,22 +961,21 @@
    "gewicht": 2
   },
   {
-   "titel": "Kragarmtreppen virtuell begehen und selbst planen",
-   "link": "https://www.bauhandwerk.de/news/kragarmtreppen-virtuell-begehen-und-selbst-planen-4457211.html",
-   "quelle": "bauhandwerk",
-   "bereich": "Bau",
-   "datum": "2026-11-30T07:00:40+00:00",
+   "titel": "Cloud-Auswahl: Sieben Kriterien entlarven schwache Anbieter",
+   "link": "https://www.mittelstandswiki.de/2026/11/cloud-auswahl-sieben-kriterien-entlarven-schwache-anbieter/",
+   "quelle": "Mittelstandswiki",
+   "bereich": "KI & Digitales",
+   "datum": "2026-11-23T08:00:00+00:00",
    "gewerke": [
-    "Schreinerei/Tischlerei",
-    "Metallbau"
+    "Alle Gewerke"
    ],
    "rollen": [
-    "Projektleitung/Bauleitung",
+    "Inhaber/Geschäftsführung",
     "Büro/Kalkulation"
    ],
    "thema": "KI & Digitales",
-   "was": "Virtuelle 3D-Ausstellung erleichtert Kunden die Planung von Kragarmtreppen ohne Vor-Ort-Termin.",
-   "tun": "Nutze digitale Showrooms zur Kundenberatung.",
+   "was": "Hilft bei der Bewertung von Cloud-Anbietern, um spätere Abhängigkeiten zu vermeiden.",
+   "tun": "Prüfe geplante Cloud-Verträge anhand der genannten Kriterien.",
    "frist": null,
    "gewicht": 1
   },
@@ -1001,25 +998,6 @@
    ]
   },
   {
-   "titel": "Cloud-Auswahl: Sieben Kriterien entlarven schwache Anbieter",
-   "link": "https://www.mittelstandswiki.de/2026/11/cloud-auswahl-sieben-kriterien-entlarven-schwache-anbieter/",
-   "quelle": "Mittelstandswiki",
-   "bereich": "KI & Digitales",
-   "datum": "2026-11-23T08:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "KI & Digitales",
-   "was": "Hilft bei der Bewertung von Cloud-Anbietern, um spätere Abhängigkeiten zu vermeiden.",
-   "tun": "Prüfe geplante Cloud-Verträge anhand der genannten Kriterien.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
    "titel": "Neufassung der DIN 1986-100 Entwässerungsanlagen",
    "link": "https://www.bauprofessor.de/news/neufassung-der-din-1986-100-entwaesserungsanlagen/",
    "quelle": "bauprofessor",
@@ -1038,6 +1016,25 @@
    "tun": "Gleiche Planungsunterlagen und Angebote mit der neuen Norm ab.",
    "frist": null,
    "gewicht": 3
+  },
+  {
+   "titel": "Semimobile Holz-Batteriestation für Baustellen und Veranstaltungen",
+   "link": "https://allgemeinebauzeitung.de/semimobile-holz-batteriestation-baustelle-vereinigung/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-05T12:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Mobile Stromversorgung ohne Netzanschluss wird für Baustellen und Außeneinsätze praktikabler.",
+   "tun": "Prüfe Einsatzmöglichkeiten für netzferne Baustellen.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Sigenergy: Plug-and-Play-Speicher mit Batteriespeicher kombinieren",
@@ -1231,21 +1228,22 @@
    "gewicht": 1
   },
   {
-   "titel": "„Ausbau Held 2026“ steht fest",
-   "link": "https://www.bauhandwerk.de/news/ausbau-held-2026-steht-fest-4456261.html",
+   "titel": "Kragarmtreppen virtuell begehen und selbst planen",
+   "link": "https://www.bauhandwerk.de/news/kragarmtreppen-virtuell-begehen-und-selbst-planen-4457211.html",
    "quelle": "bauhandwerk",
    "bereich": "Bau",
-   "datum": "2026-11-26T07:56:31+00:00",
+   "datum": "2026-11-30T07:00:40+00:00",
    "gewerke": [
-    "Innenausbau/Trockenbau"
+    "Schreinerei/Tischlerei",
+    "Metallbau"
    ],
    "rollen": [
-    "Ausbildung",
-    "Inhaber/Geschäftsführung"
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
    ],
-   "thema": "Personal & Ausbildung",
-   "was": "Der Nachwuchswettbewerb liefert Vorbilder und Argumente für eigene Azubi-Werbung im Trockenbau.",
-   "tun": "Nutze die Erfolgsgeschichten für deine Ausbildungswerbung.",
+   "thema": "KI & Digitales",
+   "was": "Virtuelle 3D-Ausstellung erleichtert Kunden die Planung von Kragarmtreppen ohne Vor-Ort-Termin.",
+   "tun": "Nutze digitale Showrooms zur Kundenberatung.",
    "frist": null,
    "gewicht": 1
   },
@@ -1292,29 +1290,37 @@
    "link": "https://www.bauprofessor.de/news/umlageklauseln-auf-den-zweiten-blick-oft-bares-geld-wert/",
    "quelle": "bauprofessor",
    "bereich": "Normen & Baurecht",
-   "datum": "2026-11-05T08:00:00+00:00"
-  },
-  {
-   "titel": "Asbest-Arbeiten: Neuer Genehmigungsbedarf ab Dezember 2026",
-   "link": "https://allgemeinebauzeitung.de/asbest-arbeiten-genehmigungsbedarf-dezember-2026/",
-   "quelle": "Allgemeine Bauzeitung",
-   "bereich": "Bau",
-   "datum": "2026-12-04T08:00:00+00:00",
+   "datum": "2026-11-05T08:00:00+00:00",
    "gewerke": [
-    "Hochbau/Rohbau",
-    "Dachdecker",
-    "Innenausbau/Trockenbau",
-    "Stuckateur/Fassade"
+    "Alle Gewerke"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
+    "Büro/Kalkulation"
    ],
-   "thema": "Recht & Pflichten",
-   "was": "Abbrucharbeiten an asbesthaltigen Materialien brauchen ab Ende 2026 eine behördliche Genehmigung.",
-   "tun": "Beantrage die Genehmigung rechtzeitig vor Projektstart, um Baustopps zu vermeiden.",
-   "frist": "2026-12-20",
+   "thema": "VOB & Verträge",
+   "was": "Pauschale Abzüge für Strom und Wasser von der Schlussrechnung sind oft unwirksam – das kann bares Geld zurückbringen.",
+   "tun": "Prüfe Umlageklauseln in euren Verträgen und fordere unrechtmäßige Abzüge zurück.",
+   "frist": null,
    "gewicht": 3
+  },
+  {
+   "titel": "Deutscher Mittelstand zeigt Umsatzwachstum im Oktober",
+   "link": "https://allgemeinebauzeitung.de/deutscher-mittelstand-umsatzwachstum-bericht/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-05T07:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Markt",
+   "was": "Kleinstbetriebe wachsen, kleinere Unternehmen bauen Personal ab – Branchentrend zur Konsolidierung.",
+   "tun": "",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Mit wenigen Klicks zum passenden Kältemittel-Zertifikat",
@@ -1470,24 +1476,6 @@
    ]
   },
   {
-   "titel": "Wert eines Betriebs beim Verkauf: Interview mit Christian Uth",
-   "link": "https://www.handwerk-magazin.de/was-ist-dein-unternehmen-beim-verkauf-wert-interview-mit-christian-uth-353696/",
-   "quelle": "handwerk magazin",
-   "bereich": "Handwerk",
-   "datum": "2026-11-30T08:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Markt",
-   "was": "Unternehmenswert und Nachfolgeplanung entscheiden über einen erfolgreichen Betriebsverkauf.",
-   "tun": "Kläre frühzeitig die eigene Nachfolgeregelung.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
    "titel": "Genug Liquidität oder Finanzloch? So findest du es heraus",
    "link": "https://www.impulse.de/finanzen/liquiditaet-ueberwachen/7643497.html",
    "quelle": "impulse",
@@ -1507,24 +1495,23 @@
    "gewicht": 2
   },
   {
-   "titel": "Herbst und Winter: Gefahren auf Baustellen vorbeugen",
-   "link": "https://www.bauhandwerk.de/news/herbst-und-winter-gefahren-auf-baustellen-vorbeugen-4455825.html",
+   "titel": "„Ausbau Held 2026“ steht fest",
+   "link": "https://www.bauhandwerk.de/news/ausbau-held-2026-steht-fest-4456261.html",
    "quelle": "bauhandwerk",
    "bereich": "Bau",
-   "datum": "2026-11-25T10:58:25+00:00",
+   "datum": "2026-11-26T07:56:31+00:00",
    "gewerke": [
-    "Alle Gewerke"
+    "Innenausbau/Trockenbau"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Monteur/Facharbeiter"
+    "Ausbildung",
+    "Inhaber/Geschäftsführung"
    ],
-   "thema": "Arbeitsschutz",
-   "was": "Kälte kann Baumaschinen und Anlagen schädigen, rechtzeitige Wintervorbereitung verhindert Ausfälle.",
-   "tun": "Prüfe und warte Maschinen vor dem Kälteeinbruch.",
+   "thema": "Personal & Ausbildung",
+   "was": "Der Nachwuchswettbewerb liefert Vorbilder und Argumente für eigene Azubi-Werbung im Trockenbau.",
+   "tun": "Nutze die Erfolgsgeschichten für deine Ausbildungswerbung.",
    "frist": null,
-   "gewicht": 2
+   "gewicht": 1
   },
   {
    "titel": "Umweltbundesamt: 60 Prozent des Stroms in 2026 aus erneuerbaren Energien",
@@ -1546,6 +1533,25 @@
    "gewicht": 1
   },
   {
+   "titel": "Diebstahl und Vandalismus auf Baustellen effektiv verhindern",
+   "link": "https://allgemeinebauzeitung.de/baustellen-diebstahl-vandalismus-schutzkonzept-pid360/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-04T09:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Arbeitsschutz",
+   "was": "Teure Geräte und Technik auf Baustellen sind im Dunkeln besonders diebstahlgefährdet, Schutzkonzepte sparen Kosten.",
+   "tun": "Prüfe Absicherung und Versicherungsschutz deiner Baustellen jetzt vor der dunklen Jahreszeit.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
    "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
    "link": "https://www.youtube.com/@institutperspektivehandwerk",
    "quelle": "IPH Podcast",
@@ -1562,25 +1568,6 @@
     "Monteur/Facharbeiter",
     "Ausbildung"
    ]
-  },
-  {
-   "titel": "Mehr als jedes zweite Bauunternehmen von Cyberangriff betroffen",
-   "link": "https://allgemeinebauzeitung.de/mehr-als-jedes-zweite-bauunternehmen-von-cyberangriff-betroffen-abz/",
-   "quelle": "Allgemeine Bauzeitung",
-   "bereich": "Bau",
-   "datum": "2026-12-04T07:21:31+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "KI & Digitales",
-   "was": "Cyberangriffe treffen immer mehr Baubetriebe, veraltete IT und NIS2-Pflichten erhöhen das Risiko.",
-   "tun": "Prüfe deine IT-Sicherheit und NIS2-Pflichten mit einem IT-Dienstleister.",
-   "frist": null,
-   "gewicht": 2
   },
   {
    "titel": "Elektronische Sicherungsschalter schützen 24-V-Versorgungen",
@@ -1639,24 +1626,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Rüsten für die PV-Montagesaison",
    "link": "https://www.shk-profi.de/news/ruesten-fuer-die-pv-montagesaison-4459449.html",
    "quelle": "SHK-Profi",
@@ -1675,6 +1644,24 @@
    "tun": "Gleiche Montageprozesse mit der erweiterten Vereinbarung ab.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Wer muss Sowieso-Kosten darlegen und beweisen?",
@@ -1696,22 +1683,22 @@
    "gewicht": 2
   },
   {
-   "titel": "Zeitmanagement im Handwerk: So setzen Sie als Chef Prioritäten",
-   "link": "https://www.handwerk-magazin.de/zeitmanagement-im-handwerk-so-setzen-sie-als-chef-prioritaeten-344760/",
+   "titel": "Wert eines Betriebs beim Verkauf: Interview mit Christian Uth",
+   "link": "https://www.handwerk-magazin.de/was-ist-dein-unternehmen-beim-verkauf-wert-interview-mit-christian-uth-353696/",
    "quelle": "handwerk magazin",
    "bereich": "Handwerk",
-   "datum": "2026-11-29T09:04:14+00:00",
+   "datum": "2026-11-30T08:00:00+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung"
    ],
-   "thema": "Personal & Ausbildung",
-   "was": "Serie zeigt, wie Chefs im Tagesgeschäft Prioritäten setzen und sich aus dem operativen Klein-Klein lösen.",
-   "tun": "Lies die Serie und ordne deine To-do-Liste neu.",
+   "thema": "Markt",
+   "was": "Unternehmenswert und Nachfolgeplanung entscheiden über einen erfolgreichen Betriebsverkauf.",
+   "tun": "Kläre frühzeitig die eigene Nachfolgeregelung.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 2
   },
   {
    "titel": "KI im Kältefachbetrieb einführen",
@@ -1733,6 +1720,25 @@
    "gewicht": 2
   },
   {
+   "titel": "KI im Unternehmen testen – aber richtig",
+   "link": "https://www.impulse.de/organisation/ki-im-unternehmen-testen-aber-richtig/7643921.html",
+   "quelle": "impulse",
+   "bereich": "Unternehmer",
+   "datum": "2026-11-26T17:02:43+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "KI & Digitales",
+   "was": "Ein strukturierter 30-Tage-Test zeigt, ob Copilot im Betrieb wirklich Nutzen bringt statt nur Lizenzkosten zu verursachen.",
+   "tun": "Teste KI-Tools zeitlich begrenzt mit konkreten Anwendungsfällen.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
    "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
    "link": "https://iph-academy.learningsuite.io/student/courses",
    "quelle": "IPH Academy",
@@ -1751,23 +1757,24 @@
    ]
   },
   {
-   "titel": "KI im Unternehmen testen – aber richtig",
-   "link": "https://www.impulse.de/organisation/ki-im-unternehmen-testen-aber-richtig/7643921.html",
-   "quelle": "impulse",
-   "bereich": "Unternehmer",
-   "datum": "2026-11-26T17:02:43+00:00",
+   "titel": "Herbst und Winter: Gefahren auf Baustellen vorbeugen",
+   "link": "https://www.bauhandwerk.de/news/herbst-und-winter-gefahren-auf-baustellen-vorbeugen-4455825.html",
+   "quelle": "bauhandwerk",
+   "bereich": "Bau",
+   "datum": "2026-11-25T10:58:25+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
+    "Projektleitung/Bauleitung",
+    "Monteur/Facharbeiter"
    ],
-   "thema": "KI & Digitales",
-   "was": "Ein strukturierter 30-Tage-Test zeigt, ob Copilot im Betrieb wirklich Nutzen bringt statt nur Lizenzkosten zu verursachen.",
-   "tun": "Teste KI-Tools zeitlich begrenzt mit konkreten Anwendungsfällen.",
+   "thema": "Arbeitsschutz",
+   "was": "Kälte kann Baumaschinen und Anlagen schädigen, rechtzeitige Wintervorbereitung verhindert Ausfälle.",
+   "tun": "Prüfe und warte Maschinen vor dem Kälteeinbruch.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 2
   },
   {
    "titel": "Welche Leistungen umfasst die Zielfindungsphase?",
