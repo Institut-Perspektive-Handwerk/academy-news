@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-13T06:25+00:00",
- "anzahl": 87,
+ "stand": "2026-12-13T23:47+00:00",
+ "anzahl": 90,
  "gewerke": [
   "Alle Gewerke",
   "Sanitär/Heizung/Klima (SHK)",
@@ -48,24 +48,6 @@
   }
  ],
  "news": [
-  {
-   "titel": "Anwesenheitsprämie: Fehlzeiten-Killer oder Gesundheitsrisiko?",
-   "link": "https://www.handwerk-magazin.de/anwesenheitspraemie-sinnvoll-oder-nicht-353707/",
-   "quelle": "handwerk magazin",
-   "bereich": "Handwerk",
-   "datum": "2026-12-12T09:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Anwesenheitsprämien gegen Fehlzeiten können Präsentismus fördern und das Teamklima belasten.",
-   "tun": "Wäge Vor- und Nachteile ab, bevor du eine Prämie einführst.",
-   "frist": null,
-   "gewicht": 2
-  },
   {
    "titel": "Die Monatsinfo 12/2026 ist erschienen.",
    "link": "https://forum-vergabe.de/monatsinfo-news/die-monatsinfo-12-2026-ist-erschienen/",
@@ -122,24 +104,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Tücken im Baustellenalltag: 4 Expertenmeinungen",
    "link": "https://www.boden-wand-decke.de/tuecken-im-baustellenalltag-4-expertenmeinungen-359035/",
    "quelle": "Boden Wand Decke",
@@ -157,6 +121,24 @@
    "tun": "Nutze die Expertenantworten für die nächste Reklamation oder Ausführungsfrage.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Arbeitsberichte über Sprachgrenzen hinweg",
@@ -216,24 +198,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Abrechnung von Vorauszahlungen am Bau",
    "link": "https://www.bauprofessor.de/news/abrechnung-von-vorauszahlungen-am-bau /",
    "quelle": "bauprofessor",
@@ -252,6 +216,24 @@
    "tun": "Prüfe laufende Verträge mit Vorauszahlungsklauseln auf korrekte Schlussabrechnung.",
    "frist": null,
    "gewicht": 3
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Öffentliche Aufträge: Wie Handwerksbetriebe ihre Zuschlagschancen verbessern",
@@ -314,6 +296,25 @@
    "gewicht": 2
   },
   {
+   "titel": "Industriestrompreis",
+   "link": "https://www.metallbau-magazin.de/news/industriestrompreis-4459488.html",
+   "quelle": "Metallbau",
+   "bereich": "Metallbau",
+   "datum": "2026-12-02T11:49:20+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Markt",
+   "was": "Unklarheit bei Industriestrompreis-Entlastung erschwert Betrieben die Kalkulation der Energiekosten.",
+   "tun": "Frag deinen Energieversorger nach konkreter Entlastungshöhe.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
    "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
    "link": "https://iph-academy.learningsuite.io/student/courses",
    "quelle": "IPH Academy",
@@ -332,21 +333,20 @@
    ]
   },
   {
-   "titel": "Industriestrompreis",
-   "link": "https://www.metallbau-magazin.de/news/industriestrompreis-4459488.html",
-   "quelle": "Metallbau",
-   "bereich": "Metallbau",
-   "datum": "2026-12-02T11:49:20+00:00",
+   "titel": "Anwesenheitsprämie: Fehlzeiten-Killer oder Gesundheitsrisiko?",
+   "link": "https://www.handwerk-magazin.de/anwesenheitspraemie-sinnvoll-oder-nicht-353707/",
+   "quelle": "handwerk magazin",
+   "bereich": "Handwerk",
+   "datum": "2026-12-12T09:00:00+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
+    "Inhaber/Geschäftsführung"
    ],
-   "thema": "Markt",
-   "was": "Unklarheit bei Industriestrompreis-Entlastung erschwert Betrieben die Kalkulation der Energiekosten.",
-   "tun": "Frag deinen Energieversorger nach konkreter Entlastungshöhe.",
+   "thema": "Personal & Ausbildung",
+   "was": "Anwesenheitsprämien gegen Fehlzeiten können Präsentismus fördern und das Teamklima belasten.",
+   "tun": "Wäge Vor- und Nachteile ab, bevor du eine Prämie einführst.",
    "frist": null,
    "gewicht": 2
   },
@@ -907,25 +907,6 @@
    ]
   },
   {
-   "titel": "E-Rechnung: Was die Pflicht für Handwerksbetriebe bedeutet",
-   "link": "https://www.handwerk-magazin.de/e-rechnung-pflicht-wie-die-umstellung-auf-digitale-formate-gelingt-337416/",
-   "quelle": "handwerk magazin",
-   "bereich": "Handwerk",
-   "datum": "2026-12-10T08:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "E-Rechnungspflicht wird ausgeweitet – prüfe jetzt, wie Abschläge und Bauleistungen künftig abgerechnet werden müssen.",
-   "tun": "Kläre mit deiner Software, ob E-Rechnungsversand bis 2027 möglich ist.",
-   "frist": null,
-   "gewicht": 3
-  },
-  {
    "titel": "So findest du Störenfriede, die dich und dein Team belasten",
    "link": "https://www.impulse.de/organisation/ungestoert-arbeiten/7644874.html",
    "quelle": "impulse",
@@ -980,6 +961,24 @@
    "thema": "Recht & Pflichten",
    "was": "Bei Insolvenz drohen Geschäftsführern strafrechtliche Ermittlungen wegen Bauforderungssicherungsgesetz und Zahlungsverhalten.",
    "tun": "Lass deine Zahlungsströme bei Liquiditätsengpässen anwaltlich prüfen.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Handwerksumsatz im dritten Quartal 2026 um ein Prozent gesunken",
+   "link": "https://allgemeinebauzeitung.de/handwerkumsatz-drittquartal-2026-rueckgang/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-11T11:36:13+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Markt",
+   "was": "Der Handwerksumsatz sank im dritten Quartal um 1 Prozent, besonders im privaten und Lebensmittelbereich.",
+   "tun": "Beobachte deine Auftragslage und passe Kalkulation an schwächere Nachfrage an.",
    "frist": null,
    "gewicht": 2
   },
@@ -1060,11 +1059,11 @@
    "gewicht": 3
   },
   {
-   "titel": "Betriebliches Mobilitätsmanagement: Praxis, Trends und Förderung",
-   "link": "https://www.handwerk-magazin.de/betriebliches-mobilitaetsmanagement-praxis-trends-und-foerderung-353271/",
+   "titel": "E-Rechnung: Was die Pflicht für Handwerksbetriebe bedeutet",
+   "link": "https://www.handwerk-magazin.de/e-rechnung-pflicht-wie-die-umstellung-auf-digitale-formate-gelingt-337416/",
    "quelle": "handwerk magazin",
    "bereich": "Handwerk",
-   "datum": "2026-12-09T08:00:00+00:00",
+   "datum": "2026-12-10T08:00:00+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
@@ -1072,11 +1071,11 @@
     "Inhaber/Geschäftsführung",
     "Büro/Kalkulation"
    ],
-   "thema": "Förderung",
-   "was": "Mobilitätsmanagement kann Fuhrpark- und Spritkosten senken und ist teils staatlich förderfähig.",
-   "tun": "Prüfe Fördermöglichkeiten für betriebliches Mobilitätsmanagement in deinem Betrieb.",
+   "thema": "Recht & Pflichten",
+   "was": "E-Rechnungspflicht wird ausgeweitet – prüfe jetzt, wie Abschläge und Bauleistungen künftig abgerechnet werden müssen.",
+   "tun": "Kläre mit deiner Software, ob E-Rechnungsversand bis 2027 möglich ist.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 3
   },
   {
    "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
@@ -1235,7 +1234,19 @@
    "link": "https://www.bauprofessor.de/news/bau-ist-produktivitaet-statt-blosser-beschaeftigung/",
    "quelle": "bauprofessor",
    "bereich": "Normen & Baurecht",
-   "datum": "2026-11-12T08:00:00+00:00"
+   "datum": "2026-11-12T08:00:00+00:00",
+   "gewerke": [
+    "Hochbau/Rohbau"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Verspätete Vorleistungen und Zusatzleistungen bremsen oft die geplante Produktivität auf der Baustelle.",
+   "tun": "Prüfe Ressourcenplanung regelmäßig gegen tatsächlichen Bauablauf.",
+   "frist": null,
+   "gewicht": 2
   },
   {
    "titel": "Baustart für Erdwärme und Abwärme an Hamburger Schlachthalle",
@@ -1273,6 +1284,27 @@
     "Monteur/Facharbeiter",
     "Ausbildung"
    ]
+  },
+  {
+   "titel": "Digitaler Zwilling senkt Verzögerungsrisiko in Rechenzentren",
+   "link": "https://allgemeinebauzeitung.de/rechenzentrum-digitale-zwillinge-verzoegerungsrisiko/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-11T08:00:00+00:00",
+   "gewerke": [
+    "Hochbau/Rohbau",
+    "TGA/Energiedienstleister",
+    "Architektur/Planung"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "KI & Digitales",
+   "was": "Digitale Zwillinge helfen, Planungsfehler bei komplexen Bauprojekten wie Rechenzentren früh zu erkennen.",
+   "tun": "Prüfe den Einsatz digitaler Zwillinge bei größeren Projekten.",
+   "frist": null,
+   "gewicht": 2
   },
   {
    "titel": "Promotionbus für den Handwerksnachwuchs unterwegs",
@@ -1331,6 +1363,43 @@
    "gewicht": 2
   },
   {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
+   "titel": "Betriebliches Mobilitätsmanagement: Praxis, Trends und Förderung",
+   "link": "https://www.handwerk-magazin.de/betriebliches-mobilitaetsmanagement-praxis-trends-und-foerderung-353271/",
+   "quelle": "handwerk magazin",
+   "bereich": "Handwerk",
+   "datum": "2026-12-09T08:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Förderung",
+   "was": "Mobilitätsmanagement kann Fuhrpark- und Spritkosten senken und ist teils staatlich förderfähig.",
+   "tun": "Prüfe Fördermöglichkeiten für betriebliches Mobilitätsmanagement in deinem Betrieb.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
    "titel": "Niedersachsen will Vergabeverfahren vereinfachen und erhöht Wertgrenzen deutlich",
    "link": "https://vergabeblog.de/2026-12-08/niedersachsen-will-vergabeverfahren-vereinfachen-und-erhoeht-wertgrenzen-deutlich/",
    "quelle": "vergabeblog",
@@ -1348,24 +1417,6 @@
    "tun": "Prüfe, ob du von vereinfachten Vergabeverfahren in Niedersachsen profitieren kannst.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Energieverbrauch für Lüftungsanlagen fast halbiert",
@@ -1407,6 +1458,24 @@
    "gewicht": 1
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Governance: Unternehmen definieren Grenzen für KI-Agenten",
    "link": "https://www.mittelstandswiki.de/2026/11/governance-unternehmen-definieren-grenzen-fuer-ki-agenten/",
    "quelle": "Mittelstandswiki",
@@ -1446,22 +1515,24 @@
    "gewicht": 1
   },
   {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
+   "titel": "Tyrolit präsentiert WSE1621 MKII mit erhöhtem Drehmoment",
+   "link": "https://allgemeinebauzeitung.de/tyrolit-wse1621-mkii-drehmoment-handhabung/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-11T07:00:00+00:00",
    "gewerke": [
-    "Alle Gewerke"
+    "Tiefbau",
+    "Hochbau/Rohbau"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
+    "Monteur/Facharbeiter"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Neue Wandsäge mit mehr Drehmoment kann Schnittzeiten bei großen Blattdurchmessern verkürzen.",
+   "tun": "Vergleiche die Technik beim nächsten Maschinenkauf.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Altersvorsorgedepot: Was Handwerker von der Reform erwarten",
@@ -1480,6 +1551,24 @@
    "tun": "Informiere dich frühzeitig über die geplanten Änderungen beim Altersvorsorgedepot.",
    "frist": null,
    "gewicht": 1
+  },
+  {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Wer Mängelansprüche geltend macht, muss den Auftragsumfang beweisen!",
@@ -1540,43 +1629,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
-   "titel": "Sichtbarkeit der Betriebe: Warum gibt es zu wenige Handwerker?",
-   "link": "https://www.handwerk-magazin.de/warum-gibt-es-zu-wenige-handwerker-353911/",
-   "quelle": "handwerk magazin",
-   "bereich": "Handwerk",
-   "datum": "2026-12-07T09:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Ausbildung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Mangelnde Sichtbarkeit von Betrieben erschwert die Nachwuchsgewinnung und verschärft den Fachkräftemangel.",
-   "tun": "Verbessere deine Außendarstellung, um bei Azubis und Bewerbern sichtbarer zu sein.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
    "titel": "Aktualisiert: UVgO 2026 – Bundeskabinett beschließt Reform der Unterschwellenvergabeordnung",
    "link": "https://forum-vergabe.de/monatsinfo-news/bundeskabinett-beschliesst-reform-der-unterschwellenvergabeordnung/",
    "quelle": "forum vergabe",
@@ -1594,6 +1646,24 @@
    "tun": "Verfolge die neuen Vergaberegeln für öffentliche Aufträge unter Schwellenwert.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Kundengeschenke: 5 Fehler, die teuer werden können",
@@ -1634,24 +1704,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Statiker darf dem Bodengutachten nicht \"blind\" vertrauen!",
    "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318160",
    "quelle": "IBR-Online",
@@ -1689,6 +1741,24 @@
    "tun": "Halte Nachträge und Vergleiche trotzdem immer schriftlich fest.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   }
  ]
 }
