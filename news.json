@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-17T19:00+00:00",
- "anzahl": 88,
+ "stand": "2026-12-17T23:38+00:00",
+ "anzahl": 90,
  "gewerke": [
   "Alle Gewerke",
   "Sanitär/Heizung/Klima (SHK)",
@@ -33,6 +33,13 @@
  ],
  "fristen": [
   {
+   "titel": "Das ändert sich 2027: Diese Stichtage solltest du kennen",
+   "link": "https://www.impulse.de/organisation/neue-gesetze-2027/7645614.html",
+   "quelle": "impulse",
+   "frist": "2027-01-01",
+   "tun": "Prüfe, welche Fristen 2027 deinen Betrieb konkret betreffen."
+  },
+  {
    "titel": "Sonnenschutz im SZR",
    "link": "https://www.metallbau-magazin.de/news/sonnenschutz-im-scheibenzwischenraum-4465319.html",
    "quelle": "Metallbau",
@@ -59,13 +66,6 @@
    "quelle": "handwerk magazin",
    "frist": "2027-01-01",
    "tun": "Prüfe mit Steuerberater die neuen Grenzen und Zahlungsregeln für 2027."
-  },
-  {
-   "titel": "Betrieb und Management: Der Jahresausblick 2027",
-   "link": "https://www.handwerk-magazin.de/betrieb-und-management-der-jahresausblick-2027-354265/",
-   "quelle": "handwerk magazin",
-   "frist": "2027-01-01",
-   "tun": "Prüfe, welche neuen Auflagen zu Asbest und Maschinen-Cybersicherheit deinen Betrieb betreffen."
   }
  ],
  "news": [
@@ -163,6 +163,25 @@
    ]
   },
   {
+   "titel": "Das ändert sich 2027: Diese Stichtage solltest du kennen",
+   "link": "https://www.impulse.de/organisation/neue-gesetze-2027/7645614.html",
+   "quelle": "impulse",
+   "bereich": "Unternehmer",
+   "datum": "2026-12-17T08:59:24+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "E-Rechnungspflicht und weitere Stichtage 2027 betreffen Buchhaltung und Verwaltung im Betrieb.",
+   "tun": "Prüfe, welche Fristen 2027 deinen Betrieb konkret betreffen.",
+   "frist": "2027-01-01",
+   "gewicht": 2
+  },
+  {
    "titel": "Digitales und Bauen: Der Jahresausblick 2027",
    "link": "https://www.handwerk-magazin.de/digitales-und-bauen-der-jahresausblick-2027-354261/",
    "quelle": "handwerk magazin",
@@ -221,6 +240,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Beibehaltung der Berufsbezeichnung „Klempner“",
    "link": "https://www.shk-profi.de/news/beibehaltung-der-berufsbezeichnung-klempner-4465707.html",
    "quelle": "SHK-Profi",
@@ -238,24 +275,6 @@
    "tun": "",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "SOLL-IST-Vergleich als Instrument der Bauablaufsteuerung",
@@ -316,6 +335,24 @@
    "gewicht": 2
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Vom Sensor zum KI-Agenten",
    "link": "https://baublatt.de/vom-sensor-zum-ki-agenten/",
    "quelle": "Baublatt",
@@ -334,24 +371,6 @@
    "tun": "Prüfe, ob deine Maschinenflotte für Telematik- und KI-Auswertung bereit ist.",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Scale Energy: AgNes frisst Ersparnisse bei Netzentgelten für Industriespeicher fast auf – Stromhandel zur Kompensation nutzen",
@@ -414,6 +433,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Mobilität und Fuhrpark: Der Jahresausblick 2027",
    "link": "https://www.handwerk-magazin.de/mobilitaet-und-fuhrpark-der-jahresausblick-2027-354110/",
    "quelle": "handwerk magazin",
@@ -431,24 +468,6 @@
    "tun": "Prüfe Fuhrparkplanung und Budget für 2027 rechtzeitig.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Empfohlen statt gesucht: Wie Kundenzufriedenheit Aufträge bringt",
@@ -507,6 +526,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Trinkwasser: Werkstoffanforderungen werden verschärft",
    "link": "https://www.shk-profi.de/news/werkstoffe-fuer-trinkwasser-werden-schaerfer-4465130.html",
    "quelle": "SHK-Profi",
@@ -527,24 +564,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "BG Bau informiert: Das ändert sich 2027 für Unternehmen",
    "link": "https://www.bauhandwerk.de/news/bg-bau-informiert-das-aendert-sich-2027-fuer-unternehmen-4465077.html",
    "quelle": "bauhandwerk",
@@ -562,24 +581,6 @@
    "tun": "Informiere dich rechtzeitig über die neuen BG-Bau-Vorgaben für 2027.",
    "frist": "2027-01-01",
    "gewicht": 3
-  },
-  {
-   "titel": "So arbeitest du und dein Team konzentriert, ohne Kunden zu verärgern",
-   "link": "https://www.impulse.de/organisation/praxistipps-konzentriert-arbeiten-plus/7645087.html",
-   "quelle": "impulse",
-   "bereich": "Unternehmer",
-   "datum": "2026-12-15T08:56:49+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Praxisbeispiele zeigen, wie du Team-Fokus und Kundenerreichbarkeit gleichzeitig organisierst.",
-   "tun": "Teste feste Zeitfenster für konzentriertes Arbeiten im Team.",
-   "frist": null,
-   "gewicht": 1
   },
   {
    "titel": "Bundestag beschließt 12. GWB-Novelle",
@@ -832,6 +833,24 @@
    ]
   },
   {
+   "titel": "So arbeitest du und dein Team konzentriert, ohne Kunden zu verärgern",
+   "link": "https://www.impulse.de/organisation/praxistipps-konzentriert-arbeiten-plus/7645087.html",
+   "quelle": "impulse",
+   "bereich": "Unternehmer",
+   "datum": "2026-12-15T08:56:49+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Personal & Ausbildung",
+   "was": "Praxisbeispiele zeigen, wie du Team-Fokus und Kundenerreichbarkeit gleichzeitig organisierst.",
+   "tun": "Teste feste Zeitfenster für konzentriertes Arbeiten im Team.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
    "titel": "Propan-Wärmepumpen für die Innenaufstellung",
    "link": "https://kaelte-luft-klima.de/klimatechnik/propan-waermepumpen-fuer-die-innenaufstellung",
    "quelle": "Kälte Luft Klima",
@@ -893,6 +912,24 @@
    "gewicht": 1
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Neue VDI 6008 Blatt 1: Planung barrierefreier Gebäude",
    "link": "https://www.bauprofessor.de/news/neue-vdi-6008-blatt-1-planung-barrierefreie-gebaeude/",
    "quelle": "bauprofessor",
@@ -911,24 +948,6 @@
    "tun": "Beachte die neue VDI 6008 bei Planung barrierefreier Bauten.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Transformation: Chefetage trägt die Verantwortung für KI",
@@ -987,6 +1006,24 @@
    "gewicht": 1
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Finanzen und Versicherungen: Der Jahresausblick 2027",
    "link": "https://www.handwerk-magazin.de/finanzen-und-versicherungen-der-jahresausblick-2027-354258/",
    "quelle": "handwerk magazin",
@@ -1004,24 +1041,6 @@
    "tun": "Prüfe mit Steuerberater die neuen Grenzen und Zahlungsregeln für 2027.",
    "frist": "2027-01-01",
    "gewicht": 2
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Frostschutzventil für Monoblock-Wärmepumpen von Caleffi",
@@ -1082,6 +1101,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Keine Preistransparenz um jeden Preis: VK Bund widerspricht KG Berlin!",
    "link": "https://vergabeblog.de/2026-12-15/keine-preistransparenz-um-jeden-preis-vk-bund-widerspricht-kg-berlin/",
    "quelle": "vergabeblog",
@@ -1099,24 +1136,6 @@
    "tun": "Beachte diese Rechtslage bei Rügen im Vergabeverfahren.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Geführte Reparatur für „wpnext“-Wärmepumpen",
@@ -1157,25 +1176,6 @@
    "tun": "Optimiere deine Ausschreibungsunterlagen und Kalkulation für öffentliche Aufträge.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Die 7 größten Fokuskiller auf der Arbeit – und was du dagegen tun kannst",
-   "link": "https://www.impulse.de/organisation/konzentriert-arbeiten-im-unternehmen/7644908.html",
-   "quelle": "impulse",
-   "bereich": "Unternehmer",
-   "datum": "2026-12-08T14:49:29+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Organisatorische Störungen kosten Produktivität – auch im Büro und auf der Baustelle.",
-   "tun": "Analysiere typische Unterbrechungen in deinem Betrieb und reduziere sie gezielt.",
-   "frist": null,
-   "gewicht": 1
   },
   {
    "titel": "Baugeld in der Krise: Wann Geschäftsführer strafbar werden",
@@ -1405,21 +1405,21 @@
    ]
   },
   {
-   "titel": "So findest du Störenfriede, die dich und dein Team belasten",
-   "link": "https://www.impulse.de/organisation/ungestoert-arbeiten/7644874.html",
+   "titel": "Die 7 größten Fokuskiller auf der Arbeit – und was du dagegen tun kannst",
+   "link": "https://www.impulse.de/organisation/konzentriert-arbeiten-im-unternehmen/7644908.html",
    "quelle": "impulse",
    "bereich": "Unternehmer",
-   "datum": "2026-12-07T14:28:58+00:00",
+   "datum": "2026-12-08T14:49:29+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
+    "Büro/Kalkulation"
    ],
    "thema": "Personal & Ausbildung",
-   "was": "Nicht jede Störung im Team ist schlecht – manche zeigen echte Probleme auf, die du lösen solltest.",
-   "tun": "Prüfe in deinem Team, welche Störungen nützlich sind und welche abgestellt gehören.",
+   "was": "Organisatorische Störungen kosten Produktivität – auch im Büro und auf der Baustelle.",
+   "tun": "Analysiere typische Unterbrechungen in deinem Betrieb und reduziere sie gezielt.",
    "frist": null,
    "gewicht": 1
   },
@@ -1616,6 +1616,25 @@
    "gewicht": 2
   },
   {
+   "titel": "So findest du Störenfriede, die dich und dein Team belasten",
+   "link": "https://www.impulse.de/organisation/ungestoert-arbeiten/7644874.html",
+   "quelle": "impulse",
+   "bereich": "Unternehmer",
+   "datum": "2026-12-07T14:28:58+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Personal & Ausbildung",
+   "was": "Nicht jede Störung im Team ist schlecht – manche zeigen echte Probleme auf, die du lösen solltest.",
+   "tun": "Prüfe in deinem Team, welche Störungen nützlich sind und welche abgestellt gehören.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
    "titel": "KI-Assistent darf keine Anträge stellen!",
    "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318451",
    "quelle": "IBR-Online",
@@ -1654,24 +1673,6 @@
    "gewicht": 3
   },
   {
-   "titel": "Nachschieben von Kündigungsgründen bei Insolvenzkündigung?",
-   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318420",
-   "quelle": "IBR-Online",
-   "bereich": "Baurecht",
-   "datum": "2026-12-15T07:20:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Das Urteil klärt, wann bei einer Insolvenzkündigung nachträglich weitere Kündigungsgründe nachgeschoben werden dürfen.",
-   "tun": "Sprich bei eigenen Kündigungen im Insolvenzfall mit deinem Anwalt über die Fristen.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
    "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
    "link": "https://iph-academy.learningsuite.io/student/event-plan",
    "quelle": "IPH Academy",
@@ -1688,6 +1689,24 @@
     "Monteur/Facharbeiter",
     "Ausbildung"
    ]
+  },
+  {
+   "titel": "Nachschieben von Kündigungsgründen bei Insolvenzkündigung?",
+   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318420",
+   "quelle": "IBR-Online",
+   "bereich": "Baurecht",
+   "datum": "2026-12-15T07:20:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Das Urteil klärt, wann bei einer Insolvenzkündigung nachträglich weitere Kündigungsgründe nachgeschoben werden dürfen.",
+   "tun": "Sprich bei eigenen Kündigungen im Insolvenzfall mit deinem Anwalt über die Fristen.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Wann ist eine Direktvergabe von Planungsleistungen zulässig?",
@@ -1745,6 +1764,24 @@
    "tun": "Prüfe eigene Widerrufsbelehrung gegenüber Verbraucherkunden auf Konformität.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   }
  ]
 }
