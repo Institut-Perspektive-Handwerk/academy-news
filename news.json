@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-16T17:14+00:00",
- "anzahl": 97,
+ "stand": "2026-12-17T00:05+00:00",
+ "anzahl": 93,
  "gewerke": [
   "Alle Gewerke",
   "Sanitär/Heizung/Klima (SHK)",
@@ -49,7 +49,7 @@
  ],
  "news": [
   {
-   "titel": "BauGB ermöglicht Sonderbauflächen für Erneuerbare",
+   "titel": "BauGB ermöglicht jetzt Sonderbauflächen für Erneuerbare",
    "link": "https://www.solarserver.de/2026/12/16/baugb-ermoeglicht-sonderbauflaechen-fuer-erneuerbare/",
    "quelle": "Solarserver",
    "bereich": "Photovoltaik",
@@ -488,22 +488,23 @@
    "gewicht": 2
   },
   {
-   "titel": "So arbeitest du und dein Team konzentriert, ohne Kunden zu verärgern",
-   "link": "https://www.impulse.de/organisation/praxistipps-konzentriert-arbeiten-plus/7645087.html",
-   "quelle": "impulse",
-   "bereich": "Unternehmer",
-   "datum": "2026-12-15T08:56:49+00:00",
+   "titel": "KI-Assistent darf keine Anträge stellen!",
+   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318451",
+   "quelle": "IBR-Online",
+   "bereich": "Baurecht",
+   "datum": "2026-12-15T23:11:49+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung"
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
    ],
-   "thema": "Personal & Ausbildung",
-   "was": "Praxisbeispiele zeigen, wie du Team-Fokus und Kundenerreichbarkeit gleichzeitig organisierst.",
-   "tun": "Teste feste Zeitfenster für konzentriertes Arbeiten im Team.",
+   "thema": "KI & Digitales",
+   "was": "Anträge bei Behörden müssen persönlich verantwortet werden, KI-Tools dürfen das nicht eigenständig übernehmen.",
+   "tun": "Prüfe, wer in deinem Betrieb Förder- oder Behördenanträge mit KI-Unterstützung stellt.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 2
   },
   {
    "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
@@ -522,6 +523,24 @@
     "Monteur/Facharbeiter",
     "Ausbildung"
    ]
+  },
+  {
+   "titel": "So arbeitest du und dein Team konzentriert, ohne Kunden zu verärgern",
+   "link": "https://www.impulse.de/organisation/praxistipps-konzentriert-arbeiten-plus/7645087.html",
+   "quelle": "impulse",
+   "bereich": "Unternehmer",
+   "datum": "2026-12-15T08:56:49+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Personal & Ausbildung",
+   "was": "Praxisbeispiele zeigen, wie du Team-Fokus und Kundenerreichbarkeit gleichzeitig organisierst.",
+   "tun": "Teste feste Zeitfenster für konzentriertes Arbeiten im Team.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Propan-Wärmepumpen für die Innenaufstellung",
@@ -561,25 +580,6 @@
    "tun": "Analysiere eigene Abläufe auf Zeitfresser bei Sanierungen.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Leistungsverweigerung wegen unbezahlter Nachträge?",
-   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318292",
-   "quelle": "IBR-Online",
-   "bereich": "Baurecht",
-   "datum": "2026-12-15T07:23:50+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "VOB & Verträge",
-   "was": "Urteil klärt, wann Leistungsverweigerung bei unbezahlten Nachträgen rechtlich zulässig ist.",
-   "tun": "Prüfe eigene Nachtragsforderungen im Licht des Urteils.",
-   "frist": null,
-   "gewicht": 3
   },
   {
    "titel": "Historische Lehmbauten mit Lehmschlämmen vor Witterung schützen",
@@ -757,25 +757,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Roter Flüssigboden als Pilotprojekt bei der Sanierung der B 102",
-   "link": "https://allgemeinebauzeitung.de/roter-flussigboden-als-pilotprojekt-bei-der-sanierung-der-b-102/",
-   "quelle": "Allgemeine Bauzeitung",
-   "bereich": "Bau",
-   "datum": "2026-12-16T12:13:17+00:00",
-   "gewerke": [
-    "Tiefbau"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Roter Flüssigboden erleichtert künftig das Erkennen von Leitungen bei Erdarbeiten und schützt vor Grundwasser.",
-   "tun": "Informiere dich über das neue Material für kommende Ausschreibungen.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
    "titel": "1,3 Mio. Wärmepumpen bis 2031 in NRW erwartet",
    "link": "https://www.ikz.de/detail/news/detail/13-mio-waermepumpen-bis-2031-in-nrw-erwartet/",
    "quelle": "IKZ",
@@ -792,6 +773,25 @@
    "thema": "Markt",
    "was": "Starker Wärmepumpen-Zubau in NRW bedeutet mehr Aufträge, aber auch mehr Bedarf an Fachkräften und Material.",
    "tun": "Plane Kapazitäten und Schulungen für steigende Wärmepumpen-Nachfrage.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Handwerk trotzt der Ausbildungskrise",
+   "link": "https://handwerk.com/betriebsfuehrung/handwerk-trotz-der-ausbildungskrise",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-15T12:28:11+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Ausbildung"
+   ],
+   "thema": "Personal & Ausbildung",
+   "was": "Trotz sinkendem Ausbildungsmarkt insgesamt legt das Handwerk bei Lehrstellen zu, viele bleiben aber unbesetzt – Nachwuchssuche bleibt entscheidend.",
+   "tun": "Prüfe deine Ausbildungswerbung und Azubi-Akquise für 2027.",
    "frist": null,
    "gewicht": 2
   },
@@ -814,25 +814,6 @@
    ]
   },
   {
-   "titel": "Handwerk trotzt der Ausbildungskrise",
-   "link": "https://handwerk.com/betriebsfuehrung/handwerk-trotz-der-ausbildungskrise",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-15T12:28:11+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Ausbildung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Trotz sinkendem Ausbildungsmarkt insgesamt legt das Handwerk bei Lehrstellen zu, viele bleiben aber unbesetzt – Nachwuchssuche bleibt entscheidend.",
-   "tun": "Prüfe deine Ausbildungswerbung und Azubi-Akquise für 2027.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
    "titel": "Pflegedusche mit geteilter Tür",
    "link": "https://www.tga-praxis.de/news/pflegedusche-mit-geteilter-tuer.html",
    "quelle": "TGA-Praxis",
@@ -852,22 +833,23 @@
    "gewicht": 1
   },
   {
-   "titel": "Nachschieben von Kündigungsgründen bei Insolvenzkündigung?",
-   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318420",
+   "titel": "Leistungsverweigerung wegen unbezahlter Nachträge?",
+   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318292",
    "quelle": "IBR-Online",
    "bereich": "Baurecht",
-   "datum": "2026-12-15T07:20:00+00:00",
+   "datum": "2026-12-15T07:23:50+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung"
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
    ],
-   "thema": "Recht & Pflichten",
-   "was": "Das Urteil klärt, wann bei einer Insolvenzkündigung nachträglich weitere Kündigungsgründe nachgeschoben werden dürfen.",
-   "tun": "Sprich bei eigenen Kündigungen im Insolvenzfall mit deinem Anwalt über die Fristen.",
+   "thema": "VOB & Verträge",
+   "was": "Urteil klärt, wann Leistungsverweigerung bei unbezahlten Nachträgen rechtlich zulässig ist.",
+   "tun": "Prüfe eigene Nachtragsforderungen im Licht des Urteils.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 3
   },
   {
    "titel": "Keine Preistransparenz um jeden Preis: VK Bund widerspricht KG Berlin!",
@@ -889,24 +871,6 @@
    "gewicht": 2
   },
   {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Buchhaltung mit KI: Interview mit David Schulte-Herbrüggen",
    "link": "https://www.handwerk-magazin.de/buchhaltung-mit-ki-interview-mit-david-schulte-herbrueggen-354241/",
    "quelle": "handwerk magazin",
@@ -924,6 +888,24 @@
    "tun": "Prüfe KI-gestützte Buchhaltungstools für dein Büro.",
    "frist": null,
    "gewicht": 1
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Kostenfreie Online-Workshops zur Raumluftqualität in Schulen",
@@ -986,24 +968,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Neue VDI 6008 Blatt 1: Planung barrierefreier Gebäude",
    "link": "https://www.bauprofessor.de/news/neue-vdi-6008-blatt-1-planung-barrierefreie-gebaeude/",
    "quelle": "bauprofessor",
@@ -1024,6 +988,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Transformation: Chefetage trägt die Verantwortung für KI",
    "link": "https://www.mittelstandswiki.de/2026/12/transformation-chefetage-traegt-die-verantwortung-fuer-ki/",
    "quelle": "Mittelstandswiki",
@@ -1040,26 +1022,6 @@
    "tun": "Setze KI- und Digitalisierungsthemen als Chefsache auf die Agenda.",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "EU stärkt Recycling von Bauabfällen mit Circular Economy Act",
-   "link": "https://allgemeinebauzeitung.de/eu-recycling-bauabfaelle-circular-economy-act/",
-   "quelle": "Allgemeine Bauzeitung",
-   "bereich": "Bau",
-   "datum": "2026-12-16T11:54:09+00:00",
-   "gewerke": [
-    "Hochbau/Rohbau",
-    "Tiefbau"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Neue EU-Vorgaben zum Bauschutt-Recycling können künftig Entsorgungs- und Materialpflichten auf Baustellen ändern.",
-   "tun": "Verfolge die Umsetzung des Circular Economy Act für dein Entsorgungskonzept.",
-   "frist": null,
-   "gewicht": 2
   },
   {
    "titel": "Heizungskeller digital aktivieren",
@@ -1082,24 +1044,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "E-Rechnung 2027: So bewerten Verbände den Zeitplan",
    "link": "https://handwerk.com/recht/e-rechnung-2027-so-bewerten-verbaende-den-zeitplan",
    "quelle": "handwerk.com",
@@ -1117,6 +1061,42 @@
    "tun": "Kläre mit deiner Software, ob E-Rechnung-fähig bis 2027.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Nachschieben von Kündigungsgründen bei Insolvenzkündigung?",
+   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318420",
+   "quelle": "IBR-Online",
+   "bereich": "Baurecht",
+   "datum": "2026-12-15T07:20:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Das Urteil klärt, wann bei einer Insolvenzkündigung nachträglich weitere Kündigungsgründe nachgeschoben werden dürfen.",
+   "tun": "Sprich bei eigenen Kündigungen im Insolvenzfall mit deinem Anwalt über die Fristen.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Bundesumweltministerium plant umfassende Öffentlichkeitsbeteiligung zur EU-PFAS-Regulierung",
@@ -1138,25 +1118,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Wann ist eine Direktvergabe von Planungsleistungen zulässig?",
-   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318322",
-   "quelle": "IBR-Online",
-   "bereich": "Baurecht",
-   "datum": "2026-12-15T05:17:26+00:00",
-   "gewerke": [
-    "Architektur/Planung"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "VOB & Verträge",
-   "was": "Das Urteil zeigt, wann öffentliche Auftraggeber Planungsleistungen ohne Ausschreibung direkt vergeben dürfen.",
-   "tun": "Prüfe das Urteil, wenn du Direktvergaben von Planungsleistungen anstrebst.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
    "titel": "Bitzer integriert Ersatzteilsuche in my Bitzer",
    "link": "https://kaelte-luft-klima.de/klimatechnik/bitzer-integriert-ersatzteilsuche-in-my-bitzer",
    "quelle": "Kälte Luft Klima",
@@ -1174,24 +1135,6 @@
    "tun": "Richte deinen my-Bitzer-Zugang ein, um Ersatzteile schneller zu finden.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Baustellen mit ChatGPT und Claude organisieren",
@@ -1233,6 +1176,24 @@
    "gewicht": 1
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Baugeld in der Krise: Wann Geschäftsführer strafbar werden",
    "link": "https://www.bauprofessor.de/news/baugeld-in-der-krise-wann-geschaeftsfuehrer-strafbar-werden/",
    "quelle": "bauprofessor",
@@ -1269,43 +1230,6 @@
    "tun": "Weise Kunden auf den Steuervorteil nur bei Fachbetrieb-Einbau hin.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
-   "titel": "Schutzbrillen neu gedacht: Warum Komfort und Design an Bedeutung gewinnen",
-   "link": "https://allgemeinebauzeitung.de/schutzbrillen-neu-gedacht-warum-komfort-und-design-an-bedeutung-gewinnen/",
-   "quelle": "Allgemeine Bauzeitung",
-   "bereich": "Bau",
-   "datum": "2026-12-16T11:48:39+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Monteur/Facharbeiter"
-   ],
-   "thema": "Arbeitsschutz",
-   "was": "Komfortablere Schutzbrillen erhöhen die Akzeptanz bei Monteuren und verbessern so die Sicherheit auf der Baustelle.",
-   "tun": "Teste neue Schutzbrillen-Modelle für deine Mannschaft.",
-   "frist": null,
-   "gewicht": 1
   },
   {
    "titel": "Total Energies übernimmt auch Geschäftsbetrieb von Pvwerk und Sonnen Tiefbau",
@@ -1346,6 +1270,24 @@
    "gewicht": 1
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Wolf: Lüftungsgerät für kleinere Schwimmhallen",
    "link": "https://www.ikz.de/klima-lueftungstechnik/news/detail/wolf-lueftungsgeraet-fuer-kleinere-schwimmhallen/",
    "quelle": "IKZ",
@@ -1363,24 +1305,6 @@
    "tun": "Prüfe das Gerät für anstehende Pool-Projekte.",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Sole-Wasser-Wärmepumpe mit Kältemittel R290",
@@ -1403,6 +1327,25 @@
    "gewicht": 2
   },
   {
+   "titel": "Wann ist eine Direktvergabe von Planungsleistungen zulässig?",
+   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318322",
+   "quelle": "IBR-Online",
+   "bereich": "Baurecht",
+   "datum": "2026-12-15T05:17:26+00:00",
+   "gewerke": [
+    "Architektur/Planung"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "VOB & Verträge",
+   "was": "Das Urteil zeigt, wann öffentliche Auftraggeber Planungsleistungen ohne Ausschreibung direkt vergeben dürfen.",
+   "tun": "Prüfe das Urteil, wenn du Direktvergaben von Planungsleistungen anstrebst.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
    "titel": "Einführung des Digitalen Euro: Das sind mögliche Folgen für das Handwerk",
    "link": "https://handwerk.com/politik-und-wirtschaft/einfuehrung-des-digitalen-euro-das-sind-moegliche-folgen-fuer-das-handwerk",
    "quelle": "handwerk.com",
@@ -1420,6 +1363,24 @@
    "tun": "Verfolge die weitere Entwicklung, Umsetzung ist noch fern.",
    "frist": null,
    "gewicht": 1
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Neues Softwareprogramm für stärker vernetzte TGA-Planung",
@@ -1460,24 +1421,6 @@
    "gewicht": 2
   },
   {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Tücken im Baustellenalltag: 4 Expertenmeinungen",
    "link": "https://www.boden-wand-decke.de/tuecken-im-baustellenalltag-4-expertenmeinungen-359035/",
    "quelle": "Boden Wand Decke",
@@ -1514,6 +1457,24 @@
    "tun": "Informiere dich über die neuen Direktauftragsgrenzen bei öffentlichen Auftraggebern.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "So findest du Störenfriede, die dich und dein Team belasten",
@@ -1554,24 +1515,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "BAG: Keine Übernahme nach jahrelanger Leiharbeit",
    "link": "https://www.handwerksblatt.de/betriebsfuehrung/bundesarbeitsgericht-bestaetigt-keine-uebernahme-nach-jahrelanger-leiharbeit",
    "quelle": "handwerksblatt",
@@ -1589,25 +1532,6 @@
    "tun": "Prüfe deine Leiharbeitsverträge im Licht des Urteils.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Entwicklerportal für Bauabläufe und KI-Anbindungen veröffentlicht",
-   "link": "https://allgemeinebauzeitung.de/baubetriebsportal-kartell-ki-anbindung-openapi/",
-   "quelle": "Allgemeine Bauzeitung",
-   "bereich": "Bau",
-   "datum": "2026-12-16T09:54:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Büro/Kalkulation",
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "KI & Digitales",
-   "was": "Neue Schnittstelle erlaubt Softwareanbindung an Bauprojekt-, Finanz- und Firmendaten für KI-Automatisierung.",
-   "tun": "Prüfe mit deinem Software-Anbieter, ob eine Anbindung Sinn ergibt.",
-   "frist": null,
-   "gewicht": 1
   },
   {
    "titel": "Bundesrat wird EEG zustimmen, aber mit kritischen Anmerkungen",
@@ -1629,6 +1553,24 @@
    "gewicht": 1
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "MiSpeL: 25 Prozent Rendite für Gewerbespeicher mit Arbitragehandel",
    "link": "https://www.pv-magazine.de/2026/12/16/mispel-25-prozent-rendite-fuer-gewerbespeicher-mit-arbitragehandel/",
    "quelle": "pv magazine",
@@ -1648,24 +1590,6 @@
    "tun": "Rechne Speicherprojekte mit den neuen MiSpeL-Bedingungen neu durch.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "EEG-Reform sorgt für Planungssicherheit",
@@ -1726,6 +1650,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "KWK-Novelle - Verbände fordern Klarstellung für Kältenetze und Erhalt des Bonus für elektrische Wärmeerzeuger",
    "link": "https://www.kka-online.info/news/kwk-novelle-verbaende-fordern-klarstellung-fuer-kaeltenetze-und-erhalt-des-bonus-fuer-elektrische-waermeerzeuger-4463001.html",
    "quelle": "KKA",
@@ -1744,24 +1686,6 @@
    "tun": "Verfolge die Novelle, sie betrifft Förderfähigkeit deiner Kälte-/Wärmeprojekte.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Parkettmarkt 2026: Übersicht für Deutschland und Europa",
@@ -1822,6 +1746,24 @@
    "gewicht": 2
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Angabe (nur) der Postanschrift in der Widerrufsbelehrung genügt!",
    "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318357",
    "quelle": "IBR-Online",
@@ -1839,24 +1781,6 @@
    "tun": "Prüfe eigene Widerrufsbelehrung gegenüber Verbraucherkunden auf Konformität.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Bautagesbericht \"blind\" unterschrieben: Auftrag erweitert!",
