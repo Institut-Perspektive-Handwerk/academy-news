@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-17T23:38+00:00",
- "anzahl": 90,
+ "stand": "2026-12-18T05:24+00:00",
+ "anzahl": 88,
  "gewerke": [
   "Alle Gewerke",
   "Sanitär/Heizung/Klima (SHK)",
@@ -70,6 +70,44 @@
  ],
  "news": [
   {
+   "titel": "Zweites SOKA-BAU-Urteil trifft weitere Betriebe",
+   "link": "https://handwerk.com/recht/zweites-soka-bau-urteil-trifft-weitere-betriebe",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-18T05:12:42+00:00",
+   "gewerke": [
+    "Tiefbau"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Auch Kamerainspektionen von Rohren und Kanälen gelten jetzt als SOKA-BAU-pflichtige Bauleistung.",
+   "tun": "Prüfe mit Steuerberater, ob dein Betrieb jetzt SOKA-BAU-beitragspflichtig wird.",
+   "frist": null,
+   "gewicht": 3
+  },
+  {
+   "titel": "Digitales Retrofit reduziert Energiekosten",
+   "link": "https://www.tga-praxis.de/news/digitales-retrofit-reduziert-energiekosten.html",
+   "quelle": "TGA-Praxis",
+   "bereich": "TGA",
+   "datum": "2026-12-18T05:00:00+00:00",
+   "gewerke": [
+    "TGA/Energiedienstleister"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Digitale Nachrüstung bestehender Anlagen kann Energiekosten senken, ohne komplette Erneuerung.",
+   "tun": "Prüfe Retrofit-Lösungen als Angebot für Bestandskunden mit alten Anlagen.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
    "titel": "Wärmepumpe in vier Leistungsgrößen",
    "link": "https://www.elektro.net/130236/waermepumpe-in-vier-leistungsgroessen/",
    "quelle": "elektro.net",
@@ -108,22 +146,22 @@
    "gewicht": 2
   },
   {
-   "titel": "Rentenreform verschoben: Handwerk fordert mehr Tempo",
-   "link": "https://handwerk.com/politik-und-wirtschaft/rentenreform-verschoben-handwerk-fordert-mehr-tempo",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-17T12:39:23+00:00",
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Markt",
-   "was": "Steigende Sozialabgaben durch verzögerte Rentenreform könnten Lohnnebenkosten im Betrieb erhöhen.",
-   "tun": "Verfolge die ZDH-Stellungnahmen zu Sozialabgaben weiter.",
-   "frist": null,
-   "gewicht": 2
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Bauschlussreinigung – so lassen sich Schäden an frischen Oberflächen vermeiden",
@@ -143,24 +181,6 @@
    "tun": "Kläre Reinigungsablauf und -mittel vor der Bauschlussreinigung mit dem Team.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Das ändert sich 2027: Diese Stichtage solltest du kennen",
@@ -221,6 +241,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Die neue UVgO: Kürzer, freier – aber auch besser?",
    "link": "https://vergabeblog.de/2026-12-17/die-neue-uvgo-kuerzer-freier-aber-auch-besser/",
    "quelle": "vergabeblog",
@@ -238,24 +276,6 @@
    "tun": "Informiere dich über die neuen Vergaberegeln vor der nächsten Ausschreibung.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Beibehaltung der Berufsbezeichnung „Klempner“",
@@ -316,6 +336,24 @@
    "gewicht": 2
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Die Monatsinfo 12/2026 ist erschienen.",
    "link": "https://forum-vergabe.de/monatsinfo-news/die-monatsinfo-12-2026-ist-erschienen/",
    "quelle": "forum vergabe",
@@ -333,24 +371,6 @@
    "tun": "Prüfe die neuen UVgO-Regelungen vor der nächsten Angebotsabgabe bei öffentlichen Aufträgen.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Vom Sensor zum KI-Agenten",
@@ -412,6 +432,42 @@
    "gewicht": 1
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
+   "titel": "Rentenreform verschoben: Handwerk fordert mehr Tempo",
+   "link": "https://handwerk.com/politik-und-wirtschaft/rentenreform-verschoben-handwerk-fordert-mehr-tempo",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-17T12:39:23+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Markt",
+   "was": "Steigende Sozialabgaben durch verzögerte Rentenreform könnten Lohnnebenkosten im Betrieb erhöhen.",
+   "tun": "Verfolge die ZDH-Stellungnahmen zu Sozialabgaben weiter.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
    "titel": "Wo PV, Batteriespeicher und Lichtbögen zum Risiko werden",
    "link": "https://www.elektro.net/130195/wo-pv-batteriespeicher-und-lichtboegen-zum-risiko-werden/",
    "quelle": "elektro.net",
@@ -433,24 +489,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Mobilität und Fuhrpark: Der Jahresausblick 2027",
    "link": "https://www.handwerk-magazin.de/mobilitaet-und-fuhrpark-der-jahresausblick-2027-354110/",
    "quelle": "handwerk magazin",
@@ -468,24 +506,6 @@
    "tun": "Prüfe Fuhrparkplanung und Budget für 2027 rechtzeitig.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Empfohlen statt gesucht: Wie Kundenzufriedenheit Aufträge bringt",
-   "link": "https://handwerk.com/betriebsfuehrung/empfohlen-statt-gesucht-wie-kundenzufriedenheit-auftraege-bringt",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-16T15:56:00+00:00",
-   "gewerke": [
-    "Maler und Lackierer"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Markt",
-   "was": "Gezielte Kundenbindung und Empfehlungsmanagement bringen mehr Aufträge als reine Neukundensuche.",
-   "tun": "Prüfe, welche der beschriebenen Maßnahmen sich auf deinen Betrieb übertragen lassen.",
-   "frist": null,
-   "gewicht": 1
   },
   {
    "titel": "KI-Rechenzentren: Kühlung effizient und ausfallsicher",
@@ -507,6 +527,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "12. GWB-Novelle: Weg frei für das Vergabescreening",
    "link": "https://vergabeblog.de/2026-12-16/12-gwb-novelle-weg-frei-fuer-das-vergabescreening/",
    "quelle": "vergabeblog",
@@ -524,24 +562,6 @@
    "tun": "Verfolge die Umsetzung und prüfe Auswirkungen auf eure Vergabeverfahren.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Trinkwasser: Werkstoffanforderungen werden verschärft",
@@ -604,6 +624,24 @@
    "gewicht": 2
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "3D-Modelle: Meshy modifiziert digitale Objekte punktgenau",
    "link": "https://www.mittelstandswiki.de/2026/12/3d-modelle-meshy-modifiziert-digitale-objekte-punktgenau/",
    "quelle": "Mittelstandswiki",
@@ -621,24 +659,6 @@
    "tun": "Teste das Tool für Präsentationsmodelle oder Werbeartikel-Entwürfe.",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Abrechnung von Vorauszahlungen am Bau",
@@ -700,6 +720,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Einsatz von Elektroheizungen",
    "link": "https://www.elektro.net/130069/einsatz-von-elektroheizhungen/",
    "quelle": "elektro.net",
@@ -718,24 +756,6 @@
    "tun": "Nutze die Studienergebnisse bei Kundenberatung zu Heizsystemen.",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Steuern und Recht: Der Jahresausblick 2027",
@@ -757,6 +777,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Empfohlen statt gesucht: Wie Kundenzufriedenheit Aufträge bringt",
+   "link": "https://handwerk.com/betriebsfuehrung/empfohlen-statt-gesucht-wie-kundenzufriedenheit-auftraege-bringt",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-16T15:56:00+00:00",
+   "gewerke": [
+    "Maler und Lackierer"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Markt",
+   "was": "Gezielte Kundenbindung und Empfehlungsmanagement bringen mehr Aufträge als reine Neukundensuche.",
+   "tun": "Prüfe, welche der beschriebenen Maßnahmen sich auf deinen Betrieb übertragen lassen.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
    "titel": "Dornbracht: Unterputzkomponenten auf einer Schiene ausrichten",
    "link": "https://www.ikz.de/sanitaertechnik/news/detail/dornbracht-unterputzkomponenten-auf-einer-schiene-ausrichten/",
    "quelle": "IKZ",
@@ -776,24 +814,22 @@
    "gewicht": 1
   },
   {
-   "titel": "Verklebt statt verschraubt: Gipsfaserelemente für Fußbodenheizung und Trockenestrich",
-   "link": "https://www.tga-praxis.de/news/verklebt-statt-verschraubt-gipsfaserelemente-fuer-fussbodenheizung-und-trockenestrich.html",
-   "quelle": "TGA-Praxis",
-   "bereich": "TGA",
-   "datum": "2026-12-16T08:20:21+00:00",
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
    "gewerke": [
-    "Sanitär/Heizung/Klima (SHK)",
-    "Fliesen- und Bodenleger"
+    "Alle Gewerke"
    ],
    "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
     "Monteur/Facharbeiter",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Verklebte statt verschraubte Gipsfaserelemente verändern Montageaufwand und Zeitplan bei Fußbodenheizung und Trockenestrich.",
-   "tun": "Vergleiche die neue Verlegeart mit deiner aktuellen Praxis.",
-   "frist": null,
-   "gewicht": 1
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Neue DStGB-Dokumentation will Wege zu effizienten kommunalen Infrastruktur-Vergaben aufzeigen",
@@ -813,24 +849,6 @@
    "tun": "Nutze die Dokumentation zur Vorbereitung auf kommunale Ausschreibungen.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "So arbeitest du und dein Team konzentriert, ohne Kunden zu verärgern",
@@ -892,6 +910,24 @@
    "gewicht": 1
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Kostenfreie Online-Workshops zur Raumluftqualität in Schulen",
    "link": "https://www.kka-online.info/news/kostenfreie-online-workshops-zur-raumluftqualitaet-in-schulen-4464187.html",
    "quelle": "KKA",
@@ -910,24 +946,6 @@
    "tun": "Melde dich zum Workshop an, falls du Schulprojekte planst.",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Neue VDI 6008 Blatt 1: Planung barrierefreier Gebäude",
@@ -987,6 +1005,24 @@
    "gewicht": 1
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Rücknahme hartmetallischer Meißel für Rohstoffrückgewinnung",
    "link": "https://allgemeinebauzeitung.de/hartmetall-meissel-rohstoffbackgewinnung-recycling/",
    "quelle": "Allgemeine Bauzeitung",
@@ -1004,24 +1040,6 @@
    "tun": "Melde gebrauchte Meißel beim Hersteller zur Rücknahme an.",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Finanzen und Versicherungen: Der Jahresausblick 2027",
@@ -1080,25 +1098,6 @@
    "tun": "Kalkuliere Risiken in Ausschreibungen von Anfang an ein, statt auf Nachträge zu hoffen.",
    "frist": null,
    "gewicht": 3
-  },
-  {
-   "titel": "Handwerk trotzt der Ausbildungskrise",
-   "link": "https://handwerk.com/betriebsfuehrung/handwerk-trotz-der-ausbildungskrise",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-15T12:28:11+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Ausbildung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Trotz sinkendem Ausbildungsmarkt insgesamt legt das Handwerk bei Lehrstellen zu, viele bleiben aber unbesetzt – Nachwuchssuche bleibt entscheidend.",
-   "tun": "Prüfe deine Ausbildungswerbung und Azubi-Akquise für 2027.",
-   "frist": null,
-   "gewicht": 2
   },
   {
    "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
@@ -1182,19 +1181,7 @@
    "link": "https://www.bauprofessor.de/news/baugeld-in-der-krise-wann-geschaeftsfuehrer-strafbar-werden/",
    "quelle": "bauprofessor",
    "bereich": "Normen & Baurecht",
-   "datum": "2026-11-17T08:00:00+00:00",
-   "gewerke": [
-    "Hochbau/Rohbau",
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Bei Insolvenz drohen Geschäftsführern strafrechtliche Ermittlungen wegen Bauforderungssicherungsgesetz und Zahlungsverhalten.",
-   "tun": "Lass deine Zahlungsströme bei Liquiditätsengpässen anwaltlich prüfen.",
-   "frist": null,
-   "gewicht": 2
+   "datum": "2026-11-17T08:00:00+00:00"
   },
   {
    "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
@@ -1272,24 +1259,24 @@
    "gewicht": 2
   },
   {
-   "titel": "1,3 Mio. Wärmepumpen bis 2031 in NRW erwartet",
-   "link": "https://www.ikz.de/detail/news/detail/13-mio-waermepumpen-bis-2031-in-nrw-erwartet/",
-   "quelle": "IKZ",
-   "bereich": "SHK",
-   "datum": "2026-12-16T07:19:31+00:00",
+   "titel": "Verklebt statt verschraubt: Gipsfaserelemente für Fußbodenheizung und Trockenestrich",
+   "link": "https://www.tga-praxis.de/news/verklebt-statt-verschraubt-gipsfaserelemente-fuer-fussbodenheizung-und-trockenestrich.html",
+   "quelle": "TGA-Praxis",
+   "bereich": "TGA",
+   "datum": "2026-12-16T08:20:21+00:00",
    "gewerke": [
     "Sanitär/Heizung/Klima (SHK)",
-    "TGA/Energiedienstleister"
+    "Fliesen- und Bodenleger"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung",
+    "Monteur/Facharbeiter",
     "Projektleitung/Bauleitung"
    ],
-   "thema": "Markt",
-   "was": "Starker Wärmepumpen-Zubau in NRW bedeutet mehr Aufträge, aber auch mehr Bedarf an Fachkräften und Material.",
-   "tun": "Plane Kapazitäten und Schulungen für steigende Wärmepumpen-Nachfrage.",
+   "thema": "Normen & Technik",
+   "was": "Verklebte statt verschraubte Gipsfaserelemente verändern Montageaufwand und Zeitplan bei Fußbodenheizung und Trockenestrich.",
+   "tun": "Vergleiche die neue Verlegeart mit deiner aktuellen Praxis.",
    "frist": null,
-   "gewicht": 2
+   "gewicht": 1
   },
   {
    "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
@@ -1310,42 +1297,43 @@
    ]
   },
   {
-   "titel": "E-Rechnung 2027: So bewerten Verbände den Zeitplan",
-   "link": "https://handwerk.com/recht/e-rechnung-2027-so-bewerten-verbaende-den-zeitplan",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-15T08:08:30+00:00",
+   "titel": "1,3 Mio. Wärmepumpen bis 2031 in NRW erwartet",
+   "link": "https://www.ikz.de/detail/news/detail/13-mio-waermepumpen-bis-2031-in-nrw-erwartet/",
+   "quelle": "IKZ",
+   "bereich": "SHK",
+   "datum": "2026-12-16T07:19:31+00:00",
    "gewerke": [
-    "Alle Gewerke"
+    "Sanitär/Heizung/Klima (SHK)",
+    "TGA/Energiedienstleister"
    ],
    "rollen": [
-    "Büro/Kalkulation",
-    "Inhaber/Geschäftsführung"
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
    ],
-   "thema": "KI & Digitales",
-   "was": "Verbände bewerten Umstellungstempo auf E-Rechnung – zeigt, wo auch dein Betrieb bei Software nachziehen muss.",
-   "tun": "Kläre mit deiner Software, ob E-Rechnung-fähig bis 2027.",
+   "thema": "Markt",
+   "was": "Starker Wärmepumpen-Zubau in NRW bedeutet mehr Aufträge, aber auch mehr Bedarf an Fachkräften und Material.",
+   "tun": "Plane Kapazitäten und Schulungen für steigende Wärmepumpen-Nachfrage.",
    "frist": null,
    "gewicht": 2
   },
   {
-   "titel": "Pflegedusche mit geteilter Tür",
-   "link": "https://www.tga-praxis.de/news/pflegedusche-mit-geteilter-tuer.html",
-   "quelle": "TGA-Praxis",
-   "bereich": "TGA",
-   "datum": "2026-12-15T08:03:46+00:00",
+   "titel": "Handwerk trotzt der Ausbildungskrise",
+   "link": "https://handwerk.com/betriebsfuehrung/handwerk-trotz-der-ausbildungskrise",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-15T12:28:11+00:00",
    "gewerke": [
-    "Sanitär/Heizung/Klima (SHK)"
+    "Alle Gewerke"
    ],
    "rollen": [
-    "Monteur/Facharbeiter",
-    "Projektleitung/Bauleitung"
+    "Inhaber/Geschäftsführung",
+    "Ausbildung"
    ],
-   "thema": "Normen & Technik",
-   "was": "Neue Pflegedusche mit geteilter Tür als Option für barrierearme Bäder.",
-   "tun": "Prüfe Produkt für Sanierungsprojekte im Pflegebereich.",
+   "thema": "Personal & Ausbildung",
+   "was": "Trotz sinkendem Ausbildungsmarkt insgesamt legt das Handwerk bei Lehrstellen zu, viele bleiben aber unbesetzt – Nachwuchssuche bleibt entscheidend.",
+   "tun": "Prüfe deine Ausbildungswerbung und Azubi-Akquise für 2027.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 2
   },
   {
    "titel": "Bitzer integriert Ersatzteilsuche in my Bitzer",
@@ -1502,42 +1490,23 @@
    ]
   },
   {
-   "titel": "Bundesumweltministerium plant umfassende Öffentlichkeitsbeteiligung zur EU-PFAS-Regulierung",
-   "link": "https://www.tga-praxis.de/news/bundesumweltministerium-plant-umfassende-oeffentlichkeitsbeteiligung-zur-eu-pfas-regulierung.html",
-   "quelle": "TGA-Praxis",
-   "bereich": "TGA",
-   "datum": "2026-12-15T07:19:09+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Eine EU-weite PFAS-Regulierung könnte Materialien und Produkte betreffen, die du einsetzt oder verbaust.",
-   "tun": "Verfolge die Öffentlichkeitsbeteiligung und prüfe betroffene Materialien in deinem Sortiment.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Einführung des Digitalen Euro: Das sind mögliche Folgen für das Handwerk",
-   "link": "https://handwerk.com/politik-und-wirtschaft/einfuehrung-des-digitalen-euro-das-sind-moegliche-folgen-fuer-das-handwerk",
+   "titel": "E-Rechnung 2027: So bewerten Verbände den Zeitplan",
+   "link": "https://handwerk.com/recht/e-rechnung-2027-so-bewerten-verbaende-den-zeitplan",
    "quelle": "handwerk.com",
    "bereich": "Handwerk",
-   "datum": "2026-12-14T08:38:44+00:00",
+   "datum": "2026-12-15T08:08:30+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
+    "Büro/Kalkulation",
+    "Inhaber/Geschäftsführung"
    ],
    "thema": "KI & Digitales",
-   "was": "Der Digitale Euro soll ab 2029 kommen und könnte den Zahlungsverkehr im Betrieb verändern.",
-   "tun": "Verfolge die weitere Entwicklung, Umsetzung ist noch fern.",
+   "was": "Verbände bewerten Umstellungstempo auf E-Rechnung – zeigt, wo auch dein Betrieb bei Software nachziehen muss.",
+   "tun": "Kläre mit deiner Software, ob E-Rechnung-fähig bis 2027.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 2
   },
   {
    "titel": "Tücken im Baustellenalltag: 4 Expertenmeinungen",
@@ -1579,24 +1548,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Die neue UVgO: Mehr als eine Reform des Vergaberechts",
    "link": "https://vergabeblog.de/2026-12-10/die-neue-uvgo-mehr-als-eine-reform-des-vergaberechts/",
    "quelle": "vergabeblog",
@@ -1614,6 +1565,24 @@
    "tun": "Informiere dich über die neuen Direktauftragsgrenzen bei öffentlichen Auftraggebern.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "So findest du Störenfriede, die dich und dein Team belasten",
@@ -1673,24 +1642,6 @@
    "gewicht": 3
   },
   {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Nachschieben von Kündigungsgründen bei Insolvenzkündigung?",
    "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318420",
    "quelle": "IBR-Online",
@@ -1707,6 +1658,24 @@
    "tun": "Sprich bei eigenen Kündigungen im Insolvenzfall mit deinem Anwalt über die Fristen.",
    "frist": null,
    "gewicht": 1
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Wann ist eine Direktvergabe von Planungsleistungen zulässig?",
@@ -1764,24 +1733,6 @@
    "tun": "Prüfe eigene Widerrufsbelehrung gegenüber Verbraucherkunden auf Konformität.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   }
  ]
 }
