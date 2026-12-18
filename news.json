@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T18:55+00:00",
+ "stand": "2026-12-18T23:42+00:00",
  "anzahl": 93,
  "gewerke": [
   "Alle Gewerke",
@@ -33,6 +33,13 @@
  ],
  "fristen": [
   {
+   "titel": "Elektroautos präziser laden mit der ISO 15118-20",
+   "link": "https://www.pv-magazine.de/2026/12/18/elektroautos-praziser-laden-mit-der-iso-15118-20/",
+   "quelle": "pv magazine",
+   "frist": "2027-01-01",
+   "tun": "Prüfe Produktlisten der Hersteller auf ISO-15118-20-Kompatibilität."
+  },
+  {
    "titel": "Sonnenschutz im SZR",
    "link": "https://www.metallbau-magazin.de/news/sonnenschutz-im-scheibenzwischenraum-4465319.html",
    "quelle": "Metallbau",
@@ -59,13 +66,6 @@
    "quelle": "handwerk magazin",
    "frist": "2027-01-01",
    "tun": "Bespreche mit dem Steuerberater die neuen Regelungen für 2027."
-  },
-  {
-   "titel": "Finanzen und Versicherungen: Der Jahresausblick 2027",
-   "link": "https://www.handwerk-magazin.de/finanzen-und-versicherungen-der-jahresausblick-2027-354258/",
-   "quelle": "handwerk magazin",
-   "frist": "2027-01-01",
-   "tun": "Prüfe mit Steuerberater die neuen Grenzen und Zahlungsregeln für 2027."
   }
  ],
  "news": [
@@ -74,28 +74,78 @@
    "link": "https://www.solarserver.de/2026/12/18/liag-neues-tool-zur-abschaetzung-des-erdwaermepotenzials/",
    "quelle": "Solarserver",
    "bereich": "Photovoltaik",
-   "datum": "2026-12-18T15:30:00+00:00"
+   "datum": "2026-12-18T15:30:00+00:00",
+   "gewerke": [
+    "TGA/Energiedienstleister"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Neues Tool erleichtert Kommunen die Standortbewertung für Erdwärme – kann Planungsanfragen an Betriebe erhöhen.",
+   "tun": "Prüfe, ob das Tool auch für eigene Projektplanung nutzbar ist.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Elektroautos präziser laden mit der ISO 15118-20",
    "link": "https://www.pv-magazine.de/2026/12/18/elektroautos-praziser-laden-mit-der-iso-15118-20/",
    "quelle": "pv magazine",
    "bereich": "Photovoltaik",
-   "datum": "2026-12-18T15:25:58+00:00"
+   "datum": "2026-12-18T15:25:58+00:00",
+   "gewerke": [
+    "Elektro",
+    "Photovoltaik/Solartechnik"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Ab 2027 müssen neue Wallboxen die ISO 15118-20 unterstützen, das betrifft Einkauf und Beratung bei Ladeinfrastruktur.",
+   "tun": "Prüfe Produktlisten der Hersteller auf ISO-15118-20-Kompatibilität.",
+   "frist": "2027-01-01",
+   "gewicht": 2
   },
   {
    "titel": "ChatGPT, Claude oder Copilot? So treffen Sie die richtige Entscheidung",
    "link": "https://www.impulse.de/organisation/chatgpt-claude-oder-copilot-so-treffen-sie-die-richtige-entscheidung/7645722.html",
    "quelle": "impulse",
    "bereich": "Unternehmer",
-   "datum": "2026-12-18T15:00:00+00:00"
+   "datum": "2026-12-18T15:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "KI & Digitales",
+   "was": "Die Wahl des KI-Tools hängt davon ab, ob es auf eure Firmendaten zugreifen soll oder nur allgemein helfen muss.",
+   "tun": "Vergleiche Copilot mit ChatGPT für eure internen Abläufe und Datenanbindung.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Verschuldungsgrad: Bei mehr als 200 Prozent wird es riskant",
    "link": "https://www.handwerk-magazin.de/verschuldungsgrad-ueber-200-wird-es-riskant-183146/",
    "quelle": "handwerk magazin",
    "bereich": "Handwerk",
-   "datum": "2026-12-18T13:00:00+00:00"
+   "datum": "2026-12-18T13:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Markt",
+   "was": "Ein zu hoher Verschuldungsgrad verschlechtert eure Verhandlungsposition bei Krediten und Banken.",
+   "tun": "Prüfe regelmäßig dein Verhältnis von Fremd- zu Eigenkapital.",
+   "frist": null,
+   "gewicht": 2
   },
   {
    "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
