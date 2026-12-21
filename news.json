@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T23:34+00:00",
+ "stand": "2026-12-21T05:41+00:00",
  "anzahl": 95,
  "gewerke": [
   "Alle Gewerke",
@@ -301,25 +301,6 @@
    "gewicht": 3
   },
   {
-   "titel": "Digitales Retrofit reduziert Energiekosten",
-   "link": "https://www.tga-praxis.de/news/digitales-retrofit-reduziert-energiekosten.html",
-   "quelle": "TGA-Praxis",
-   "bereich": "TGA",
-   "datum": "2026-12-18T05:00:00+00:00",
-   "gewerke": [
-    "TGA/Energiedienstleister"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Digitale Nachrüstung bestehender Anlagen kann Energiekosten senken, ohne komplette Erneuerung.",
-   "tun": "Prüfe Retrofit-Lösungen als Angebot für Bestandskunden mit alten Anlagen.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
    "titel": "Bauschlussreinigung – so lassen sich Schäden an frischen Oberflächen vermeiden",
    "link": "https://www.bauhandwerk.de/news/bauschlussreinigung-so-lassen-sich-schaeden-an-frischen-oberflaechen-vermeiden-4466092.html",
    "quelle": "bauhandwerk",
@@ -335,6 +316,25 @@
    "thema": "Normen & Technik",
    "was": "Falsche Reinigungsmethoden kurz vor Übergabe können frische Oberflächen beschädigen und Nacharbeit verursachen.",
    "tun": "Kläre Reinigungsablauf und -mittel vor der Bauschlussreinigung mit dem Team.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Heizungsmarkt erholt sich",
+   "link": "https://www.shk-profi.de/news/heizungsmarkt-erholt-sich-4465995.html",
+   "quelle": "SHK-Profi",
+   "bereich": "SHK",
+   "datum": "2026-12-17T10:09:22+00:00",
+   "gewerke": [
+    "Sanitär/Heizung/Klima (SHK)"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Markt",
+   "was": "Die Nachfrage nach Heizungen zieht wieder an, auch dank BEG-Förderung – plane Kapazitäten entsprechend.",
+   "tun": "Prüfe Auftragslage und Personalplanung für steigende Nachfrage.",
    "frist": null,
    "gewicht": 2
   },
@@ -355,25 +355,6 @@
     "Monteur/Facharbeiter",
     "Ausbildung"
    ]
-  },
-  {
-   "titel": "Heizungsmarkt erholt sich",
-   "link": "https://www.shk-profi.de/news/heizungsmarkt-erholt-sich-4465995.html",
-   "quelle": "SHK-Profi",
-   "bereich": "SHK",
-   "datum": "2026-12-17T10:09:22+00:00",
-   "gewerke": [
-    "Sanitär/Heizung/Klima (SHK)"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Markt",
-   "was": "Die Nachfrage nach Heizungen zieht wieder an, auch dank BEG-Förderung – plane Kapazitäten entsprechend.",
-   "tun": "Prüfe Auftragslage und Personalplanung für steigende Nachfrage.",
-   "frist": null,
-   "gewicht": 2
   },
   {
    "titel": "SOLL-IST-Vergleich als Instrument der Bauablaufsteuerung",
@@ -434,24 +415,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Die Monatsinfo 12/2026 ist erschienen.",
    "link": "https://forum-vergabe.de/monatsinfo-news/die-monatsinfo-12-2026-ist-erschienen/",
    "quelle": "forum vergabe",
@@ -469,6 +432,24 @@
    "tun": "Prüfe die neuen UVgO-Regelungen vor der nächsten Angebotsabgabe bei öffentlichen Aufträgen.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "ChatGPT, Claude oder Copilot? So treffen Sie die richtige Entscheidung",
@@ -526,6 +507,25 @@
    "tun": "Baue Wärmepumpen-Know-how und Lagerbestand aus.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Digitales Retrofit reduziert Energiekosten",
+   "link": "https://www.tga-praxis.de/news/digitales-retrofit-reduziert-energiekosten.html",
+   "quelle": "TGA-Praxis",
+   "bereich": "TGA",
+   "datum": "2026-12-18T05:00:00+00:00",
+   "gewerke": [
+    "TGA/Energiedienstleister"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Digitale Nachrüstung bestehender Anlagen kann Energiekosten senken, ohne komplette Erneuerung.",
+   "tun": "Prüfe Retrofit-Lösungen als Angebot für Bestandskunden mit alten Anlagen.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
@@ -1366,24 +1366,23 @@
    "gewicht": 1
   },
   {
-   "titel": "Verklebt statt verschraubt: Gipsfaserelemente für Fußbodenheizung und Trockenestrich",
-   "link": "https://www.tga-praxis.de/news/verklebt-statt-verschraubt-gipsfaserelemente-fuer-fussbodenheizung-und-trockenestrich.html",
-   "quelle": "TGA-Praxis",
-   "bereich": "TGA",
-   "datum": "2026-12-16T08:20:21+00:00",
+   "titel": "Handwerk trotzt der Ausbildungskrise",
+   "link": "https://handwerk.com/betriebsfuehrung/handwerk-trotz-der-ausbildungskrise",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-15T12:28:11+00:00",
    "gewerke": [
-    "Sanitär/Heizung/Klima (SHK)",
-    "Fliesen- und Bodenleger"
+    "Alle Gewerke"
    ],
    "rollen": [
-    "Monteur/Facharbeiter",
-    "Projektleitung/Bauleitung"
+    "Inhaber/Geschäftsführung",
+    "Ausbildung"
    ],
-   "thema": "Normen & Technik",
-   "was": "Verklebte statt verschraubte Gipsfaserelemente verändern Montageaufwand und Zeitplan bei Fußbodenheizung und Trockenestrich.",
-   "tun": "Vergleiche die neue Verlegeart mit deiner aktuellen Praxis.",
+   "thema": "Personal & Ausbildung",
+   "was": "Trotz sinkendem Ausbildungsmarkt insgesamt legt das Handwerk bei Lehrstellen zu, viele bleiben aber unbesetzt – Nachwuchssuche bleibt entscheidend.",
+   "tun": "Prüfe deine Ausbildungswerbung und Azubi-Akquise für 2027.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 2
   },
   {
    "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
@@ -1402,25 +1401,6 @@
     "Monteur/Facharbeiter",
     "Ausbildung"
    ]
-  },
-  {
-   "titel": "Handwerk trotzt der Ausbildungskrise",
-   "link": "https://handwerk.com/betriebsfuehrung/handwerk-trotz-der-ausbildungskrise",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-15T12:28:11+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Ausbildung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Trotz sinkendem Ausbildungsmarkt insgesamt legt das Handwerk bei Lehrstellen zu, viele bleiben aber unbesetzt – Nachwuchssuche bleibt entscheidend.",
-   "tun": "Prüfe deine Ausbildungswerbung und Azubi-Akquise für 2027.",
-   "frist": null,
-   "gewicht": 2
   },
   {
    "titel": "Keine Preistransparenz um jeden Preis: VK Bund widerspricht KG Berlin!",
@@ -1481,24 +1461,6 @@
    "gewicht": 2
   },
   {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Bundesrat lässt EEG 2027 und Netzanschlusspaket passieren",
    "link": "https://www.pv-magazine.de/2026/12/18/bundesrat-laesst-eeg-2027-und-netzanschlusspaket-passieren/",
    "quelle": "pv magazine",
@@ -1516,6 +1478,24 @@
    "tun": "Beobachte den weiteren Zeitplan bis zur EU-Zustimmung.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "EWS nimmt Speicher von Dyness ins Sortiment",
@@ -1576,24 +1556,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Finanzen und Versicherungen: Der Jahresausblick 2027",
    "link": "https://www.handwerk-magazin.de/finanzen-und-versicherungen-der-jahresausblick-2027-354258/",
    "quelle": "handwerk magazin",
@@ -1613,6 +1575,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Frostschutzventil für Monoblock-Wärmepumpen von Caleffi",
    "link": "https://www.ikz.de/heizungstechnik/news/detail/frostschutzventil-fuer-monoblock-waermepumpen-von-caleffi/",
    "quelle": "IKZ",
@@ -1629,6 +1609,26 @@
    "thema": "Normen & Technik",
    "was": "Neues Frostschutzventil kann Ausfälle an Monoblock-Wärmepumpen im Winter verhindern.",
    "tun": "Prüfe das Ventil für den Einsatz bei anstehenden Wärmepumpen-Installationen.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
+   "titel": "Verklebt statt verschraubt: Gipsfaserelemente für Fußbodenheizung und Trockenestrich",
+   "link": "https://www.tga-praxis.de/news/verklebt-statt-verschraubt-gipsfaserelemente-fuer-fussbodenheizung-und-trockenestrich.html",
+   "quelle": "TGA-Praxis",
+   "bereich": "TGA",
+   "datum": "2026-12-16T08:20:21+00:00",
+   "gewerke": [
+    "Sanitär/Heizung/Klima (SHK)",
+    "Fliesen- und Bodenleger"
+   ],
+   "rollen": [
+    "Monteur/Facharbeiter",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Verklebte statt verschraubte Gipsfaserelemente verändern Montageaufwand und Zeitplan bei Fußbodenheizung und Trockenestrich.",
+   "tun": "Vergleiche die neue Verlegeart mit deiner aktuellen Praxis.",
    "frist": null,
    "gewicht": 1
   },
