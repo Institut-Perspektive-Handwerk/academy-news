@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-29T02:57+00:00",
- "anzahl": 85,
+ "stand": "2026-12-29T12:33+00:00",
+ "anzahl": 86,
  "gewerke": [
   "Alle Gewerke",
   "Sanitär/Heizung/Klima (SHK)",
@@ -33,18 +33,18 @@
  ],
  "fristen": [
   {
-   "titel": "Diese Branchenmindestlöhne gelten 2027 im Handwerk",
-   "link": "https://handwerk.com/politik-und-wirtschaft/diese-branchenmindestloehne-gelten-2027-im-handwerk",
-   "quelle": "handwerk.com",
-   "frist": "2027-01-01",
-   "tun": "Prüfe Löhne und Tarife auf die neuen Mindestsätze."
-  },
-  {
    "titel": "Sonnenschutz im SZR",
    "link": "https://www.metallbau-magazin.de/news/sonnenschutz-im-scheibenzwischenraum-4465319.html",
    "quelle": "Metallbau",
    "frist": "2027-01-01",
    "tun": "Informiere dich über die neuen Anforderungen an SZR-Sonnenschutz."
+  },
+  {
+   "titel": "Diese Branchenmindestlöhne gelten 2027 im Handwerk",
+   "link": "https://handwerk.com/politik-und-wirtschaft/diese-branchenmindestloehne-gelten-2027-im-handwerk",
+   "quelle": "handwerk.com",
+   "frist": "2027-01-01",
+   "tun": "Prüfe Löhne und Tarife auf die neuen Mindestsätze."
   },
   {
    "titel": "Neue Version des EEBUS Handwerkertools",
@@ -54,58 +54,344 @@
    "tun": "Prüfe Lizenzbedarf und Kosten rechtzeitig vor Januar 2027."
   },
   {
-   "titel": "BG Bau informiert: Das ändert sich 2027 für Unternehmen",
-   "link": "https://www.bauhandwerk.de/news/bg-bau-informiert-das-aendert-sich-2027-fuer-unternehmen-4465077.html",
-   "quelle": "bauhandwerk",
-   "frist": "2027-01-01",
-   "tun": "Informiere dich rechtzeitig über die neuen BG-Bau-Vorgaben für 2027."
-  },
-  {
    "titel": "Das ändert sich 2027: Diese Stichtage solltest du kennen",
    "link": "https://www.impulse.de/organisation/neue-gesetze-2027/7645614.html",
    "quelle": "impulse",
    "frist": "2027-01-01",
    "tun": "Prüfe, welche Fristen 2027 deinen Betrieb konkret betreffen."
+  },
+  {
+   "titel": "Leistung 2026, Abrechnung 2027: Ist eine E-Rechnung Pflicht?",
+   "link": "https://handwerk.com/steuern-und-finanzen/leistung-2026-abrechnung-2027-ist-eine-e-rechnung-pflicht",
+   "quelle": "handwerk.com",
+   "frist": "2027-01-01",
+   "tun": "Prüfe mit Steuerberater deine Übergangsfälle bei Leistungszeitraum 2026."
   }
  ],
  "news": [
   {
-   "titel": "Jahresrückblick 2026: Befragung im Elektrohandwerk zu Netzanschlussverfahren ergibt reichlich Verbesserungsbedarf",
-   "link": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-befragung-im-elektrohandwerk-zu-netzanschlussverfahren-ergibt-reichlich-verbesserungsbedarf/",
-   "quelle": "pv magazine",
-   "bereich": "Photovoltaik",
-   "datum": "2026-12-28T15:08:00+00:00",
+   "titel": "Hottgenroth: Gebäude-Scans: Räume digital ­erfassen und dokumentieren",
+   "link": "https://www.ikz.de/detail/news/detail/hottgenroth-gebaeude-scans-raeume-digital-erfassen-und-dokumentieren/",
+   "quelle": "IKZ",
+   "bereich": "SHK",
+   "datum": "2026-12-29T11:12:00+00:00",
    "gewerke": [
-    "Elektro",
-    "Photovoltaik/Solartechnik"
+    "Sanitär/Heizung/Klima (SHK)",
+    "TGA/Energiedienstleister",
+    "Architektur/Planung"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "KI & Digitales",
+   "was": "LiDAR-Scan-App ermöglicht schnelle digitale Raumaufnahme per Smartphone für Planung und Dokumentation.",
+   "tun": "Teste die App bei nächster Bestandsaufnahme.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Bund beendet Förderung für E-Lastenräder vorzeitig",
+   "link": "https://www.handwerksblatt.de/betriebsfuehrung/bund-beendet-foerderung-fuer-e-lastenraeder-vorzeitig",
+   "quelle": "handwerksblatt",
+   "bereich": "Handwerk",
+   "datum": "2026-12-29T10:13:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Förderung",
+   "was": "Zuschuss für E-Lastenräder im Betrieb läuft vorzeitig aus, Anträge nur noch kurz möglich.",
+   "tun": "Stelle Förderantrag jetzt, falls Anschaffung geplant ist.",
+   "frist": "2027-01-15",
+   "gewicht": 2
+  },
+  {
+   "titel": "VOB: 40 Prozent herausholen statt nur die Fünf-Prozent-Pauschale",
+   "link": "https://www.handwerk-magazin.de/vob-gekuendigt-wegen-schlechter-planung-warum-fuenf-prozent-zu-wenig-sind-354249/",
+   "quelle": "handwerk magazin",
+   "bereich": "Handwerk",
+   "datum": "2026-12-29T09:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "VOB & Verträge",
+   "was": "Bei Kündigung wegen mangelhafter Planung des AG kannst du oft mehr als die Fünf-Prozent-Pauschale durchsetzen.",
+   "tun": "Prüfe bei Kündigung die tatsächliche Schadenshöhe statt Pauschale zu akzeptieren.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Baden-Württemberg will Meisterprämie 2027 verdoppeln",
+   "link": "https://handwerk.com/politik-und-wirtschaft/baden-wuerttemberg-will-meisterpraemie-2027-verdoppeln",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-29T08:55:24+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Ausbildung"
+   ],
+   "thema": "Förderung",
+   "was": "Meisterprämie in Baden-Württemberg soll sich 2027 verdoppeln und einfacher zu beantragen sein.",
+   "tun": "Informiere angehende Meister über die höhere Prämie.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
+   "titel": "Die Prozesse sind klar: Wie verhindere ich, dass alle arbeiten wie vorher?",
+   "link": "https://www.impulse.de/organisation/prozesse-definieren-plus/7644828.html",
+   "quelle": "impulse",
+   "bereich": "Unternehmer",
+   "datum": "2026-12-29T07:07:21+00:00",
+   "gewerke": [
+    "Alle Gewerke"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
     "Projektleitung/Bauleitung"
    ],
-   "thema": "Recht & Pflichten",
-   "was": "Netzanschluss- und Inbetriebnahmeprozesse bei Verteilnetzbetreibern bleiben laut Umfrage bürokratisch und schlecht kommuniziert.",
-   "tun": "Plane bei Netzanschlussverfahren realistische Pufferzeiten ein.",
+   "thema": "Personal & Ausbildung",
+   "was": "Klare Prozesse bringen nur etwas, wenn sie im Alltag auch konsequent eingehalten und kontrolliert werden.",
+   "tun": "Richte regelmäßige Kontrollpunkte ein, um alte Gewohnheiten zu durchbrechen.",
    "frist": null,
    "gewicht": 2
   },
   {
-   "titel": "EEG 2027: Kleine Solaranlagen behalten die Einspeisevergütung",
-   "link": "https://www.handwerksblatt.de/betriebsfuehrung/eeg-2027-kleine-solaranlagen-behalten-die-einspeiseverguetung",
-   "quelle": "handwerksblatt",
-   "bereich": "Handwerk",
-   "datum": "2026-12-28T13:39:00+00:00",
+   "titel": "Partnerschaft: Ventomaxx und GC-Gruppe",
+   "link": "https://www.shk-profi.de/news/partnerschaft-zwischen-ventomaxx-und-gc-gruppe-4467811.html",
+   "quelle": "SHK-Profi",
+   "bereich": "SHK",
+   "datum": "2026-12-28T08:38:41+00:00",
+   "gewerke": [
+    "Sanitär/Heizung/Klima (SHK)",
+    "Kälte- und Klimatechnik"
+   ],
+   "rollen": [
+    "Büro/Kalkulation",
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Preise & Material",
+   "was": "Ventomaxx-Lüftungsprodukte werden ab 2027 bevorzugt über die GC-Gruppe vertrieben, das ändert deine Bezugswege.",
+   "tun": "Kläre neue Lieferwege und Konditionen mit deinem GC-Großhändler.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
+   "titel": "Cyberresilienz: Unternehmen brauchen hohe Angriffshürden",
+   "link": "https://www.mittelstandswiki.de/2026/12/cyber-resilienz-unternehmen-brauchen-hohe-angriffshuerden/",
+   "quelle": "Mittelstandswiki",
+   "bereich": "KI & Digitales",
+   "datum": "2026-12-23T08:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "KI & Digitales",
+   "was": "Cyberangriffe treffen zunehmend auch kleinere Betriebe – aktive Abwehrstrategien schützen Daten und Betrieb.",
+   "tun": "Prüfe IT-Sicherheitsmaßnahmen und sensibilisiere dein Team.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Höhe der Bauhandwerkersicherheit beim Einheitspreisvertrag?",
+   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318328",
+   "quelle": "IBR-Online",
+   "bereich": "Baurecht",
+   "datum": "2026-12-23T07:35:16+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "VOB & Verträge",
+   "was": "Urteil klärt, wie hoch die Bauhandwerkersicherung beim Einheitspreisvertrag berechnet werden darf.",
+   "tun": "Prüfe Sicherungsforderungen bei Einheitspreisverträgen anhand des Urteils.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
+   "titel": "Bauschlussreinigung – so lassen sich Schäden an frischen Oberflächen vermeiden",
+   "link": "https://www.bauhandwerk.de/news/bauschlussreinigung-so-lassen-sich-schaeden-an-frischen-oberflaechen-vermeiden-4466092.html",
+   "quelle": "bauhandwerk",
+   "bereich": "Bau",
+   "datum": "2026-12-17T12:04:22+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Monteur/Facharbeiter"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Falsche Reinigungsmethoden kurz vor Übergabe können frische Oberflächen beschädigen und Nacharbeit verursachen.",
+   "tun": "Kläre Reinigungsablauf und -mittel vor der Bauschlussreinigung mit dem Team.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "SOLL-IST-Vergleich als Instrument der Bauablaufsteuerung",
+   "link": "https://www.bauprofessor.de/news/soll-ist-vergleich-als-instrument-der-bauablaufsteuerung/",
+   "quelle": "bauprofessor",
+   "bereich": "Normen & Baurecht",
+   "datum": "2026-12-16T08:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Laufender SOLL-IST-Vergleich hilft, Terminabweichungen auf der Baustelle früh zu erkennen statt erst danach zu reagieren.",
+   "tun": "Prüfe, ob dein Bauablauf regelmäßig mit dem Plan abgeglichen wird.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Sonnenschutz im SZR",
+   "link": "https://www.metallbau-magazin.de/news/sonnenschutz-im-scheibenzwischenraum-4465319.html",
+   "quelle": "Metallbau",
+   "bereich": "Metallbau",
+   "datum": "2026-12-15T16:40:18+00:00",
+   "gewerke": [
+    "Fensterbau/Glas",
+    "Metallbau"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Ab 2027 verweist das GModG auf die neue DIN 4108-2, Sonnenschutz im Scheibenzwischenraum wird dadurch wichtiger bei Planung und Ausschreibung.",
+   "tun": "Informiere dich über die neuen Anforderungen an SZR-Sonnenschutz.",
+   "frist": "2027-01-01",
+   "gewicht": 2
+  },
+  {
+   "titel": "Netzentgelte steigen 2027 auch bei viel Solar und Wind",
+   "link": "https://www.solarserver.de/2026/12/29/netzentgelte-steigen-2027-auch-bei-viel-solar-und-wind/",
+   "quelle": "Solarserver",
+   "bereich": "Photovoltaik",
+   "datum": "2026-12-29T10:00:00+00:00",
    "gewerke": [
     "Photovoltaik/Solartechnik",
+    "TGA/Energiedienstleister",
     "Elektro"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
     "Büro/Kalkulation"
    ],
-   "thema": "Förderung",
-   "was": "Kunden mit kleinen Dachanlagen unter 20 kW können weiterhin mit fester Einspeisevergütung kalkulieren.",
-   "tun": "Informiere Kunden über die fortbestehende Einspeisevergütung.",
+   "thema": "Markt",
+   "was": "Steigende Netzentgelte 2027 erhöhen die Stromkosten auch dort, wo viel Solar und Wind eingespeist wird.",
+   "tun": "Kalkuliere höhere Energiekosten in Angeboten und Betriebskosten ein.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
+   "titel": "Edelstahl-Installationsrohre sollen CO₂-Emissionen senken",
+   "link": "https://allgemeinebauzeitung.de/edelstahl-installationsrohre-sollen-co-emissionen-senken-abz/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-29T09:00:00+00:00",
+   "gewerke": [
+    "Elektro"
+   ],
+   "rollen": [
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Neue EPD-zertifizierte Edelstahl-Installationsrohre bieten eine CO2-ärmere Alternative für Elektroinstallationen.",
+   "tun": "Prüfe die Rohre als Option für nachhaltigere Ausschreibungen.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
+   "titel": "Neue Pauschbeträge für Reisekosten",
+   "link": "https://www.handwerksblatt.de/betriebsfuehrung/neue-pauschbetraege-fuer-reisekosten",
+   "quelle": "handwerksblatt",
+   "bereich": "Handwerk",
+   "datum": "2026-12-29T08:37:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Büro/Kalkulation",
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Neue Auslands-Pauschbeträge gelten für die Abrechnung von Montage- und Dienstreisen ins Ausland.",
+   "tun": "Prüfe die neuen Pauschbeträge in der Reisekostenabrechnung.",
    "frist": null,
    "gewicht": 2
   },
@@ -185,176 +471,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Cyberresilienz: Unternehmen brauchen hohe Angriffshürden",
-   "link": "https://www.mittelstandswiki.de/2026/12/cyber-resilienz-unternehmen-brauchen-hohe-angriffshuerden/",
-   "quelle": "Mittelstandswiki",
-   "bereich": "KI & Digitales",
-   "datum": "2026-12-23T08:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "KI & Digitales",
-   "was": "Cyberangriffe treffen zunehmend auch kleinere Betriebe – aktive Abwehrstrategien schützen Daten und Betrieb.",
-   "tun": "Prüfe IT-Sicherheitsmaßnahmen und sensibilisiere dein Team.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Höhe der Bauhandwerkersicherheit beim Einheitspreisvertrag?",
-   "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318328",
-   "quelle": "IBR-Online",
-   "bereich": "Baurecht",
-   "datum": "2026-12-23T07:35:16+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "VOB & Verträge",
-   "was": "Urteil klärt, wie hoch die Bauhandwerkersicherung beim Einheitspreisvertrag berechnet werden darf.",
-   "tun": "Prüfe Sicherungsforderungen bei Einheitspreisverträgen anhand des Urteils.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Bauschlussreinigung – so lassen sich Schäden an frischen Oberflächen vermeiden",
-   "link": "https://www.bauhandwerk.de/news/bauschlussreinigung-so-lassen-sich-schaeden-an-frischen-oberflaechen-vermeiden-4466092.html",
-   "quelle": "bauhandwerk",
-   "bereich": "Bau",
-   "datum": "2026-12-17T12:04:22+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Monteur/Facharbeiter"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Falsche Reinigungsmethoden kurz vor Übergabe können frische Oberflächen beschädigen und Nacharbeit verursachen.",
-   "tun": "Kläre Reinigungsablauf und -mittel vor der Bauschlussreinigung mit dem Team.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
-   "titel": "SOLL-IST-Vergleich als Instrument der Bauablaufsteuerung",
-   "link": "https://www.bauprofessor.de/news/soll-ist-vergleich-als-instrument-der-bauablaufsteuerung/",
-   "quelle": "bauprofessor",
-   "bereich": "Normen & Baurecht",
-   "datum": "2026-12-16T08:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Laufender SOLL-IST-Vergleich hilft, Terminabweichungen auf der Baustelle früh zu erkennen statt erst danach zu reagieren.",
-   "tun": "Prüfe, ob dein Bauablauf regelmäßig mit dem Plan abgeglichen wird.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Sonnenschutz im SZR",
-   "link": "https://www.metallbau-magazin.de/news/sonnenschutz-im-scheibenzwischenraum-4465319.html",
-   "quelle": "Metallbau",
-   "bereich": "Metallbau",
-   "datum": "2026-12-15T16:40:18+00:00",
-   "gewerke": [
-    "Fensterbau/Glas",
-    "Metallbau"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Ab 2027 verweist das GModG auf die neue DIN 4108-2, Sonnenschutz im Scheibenzwischenraum wird dadurch wichtiger bei Planung und Ausschreibung.",
-   "tun": "Informiere dich über die neuen Anforderungen an SZR-Sonnenschutz.",
-   "frist": "2027-01-01",
-   "gewicht": 2
-  },
-  {
-   "titel": "Körperlich arbeiten und fit bleiben: Welcher Ausgleich im Handwerk hilft",
-   "link": "https://www.handwerksblatt.de/betriebsfuehrung/koerperlich-arbeiten-und-fit-bleiben-welcher-ausgleich-im-handwerk-hilft",
-   "quelle": "handwerksblatt",
-   "bereich": "Handwerk",
-   "datum": "2026-12-28T11:38:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Monteur/Facharbeiter",
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Arbeitsschutz",
-   "was": "Einseitige körperliche Belastung durch Knien, Heben oder Überkopfarbeit lässt sich mit gezielten Übungen ausgleichen.",
-   "tun": "Biete Mitarbeitenden passende Ausgleichsübungen im Arbeitsalltag an.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Wie die Photovoltaik mehr Wintersonne in Strom umwandelt",
-   "link": "https://www.solarserver.de/2026/12/28/wie-die-photovoltaik-mehr-wintersonne-in-strom-umwandelt/",
-   "quelle": "Solarserver",
-   "bereich": "Photovoltaik",
-   "datum": "2026-12-28T11:00:00+00:00",
-   "gewerke": [
-    "Photovoltaik/Solartechnik"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Senkrecht montierte Module an Südfassaden liefern im Winter laut Verband bis zu 40 Prozent mehr Ertrag.",
-   "tun": "Prüfe Fassadenmontage als Option für bessere Winterausbeute.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Neue Version des EEBUS Handwerkertools",
    "link": "https://www.elektro.net/130267/neue-version-des-eebus-handwerkertools/",
    "quelle": "elektro.net",
@@ -395,60 +511,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Mutterschutz: Was die Bundesfamilienministerin plant",
-   "link": "https://handwerk.com/politik-und-wirtschaft/mutterschutz-was-die-bundesfamilienministerin-plant",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-23T08:19:37+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Geplanter Mutterschutz für Selbstständige könnte neue Absicherungspflichten für Chefinnen bringen.",
-   "tun": "Verfolge die Gesetzgebung, falls du selbst betroffen sein könntest.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "Formoptimierte Wärmeübertrager für die Kältetechnik",
-   "link": "https://kaelte-luft-klima.de/klimatechnik/formoptimierte-waermeuebertrager-fuer-die-kaeltetechnik",
-   "quelle": "Kälte Luft Klima",
-   "bereich": "Kälte & Klima",
-   "datum": "2026-12-23T08:00:23+00:00",
-   "gewerke": [
-    "Kälte- und Klimatechnik"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Normen & Technik",
-   "was": "3D-gedruckte, formoptimierte Wärmeübertrager zeigen im Labor bessere Effizienz – noch Zukunftsmusik, aber Trend beobachten.",
-   "tun": "",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Anforderungen an die Wartepflicht bei Kostenüberschreitung?",
    "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318607",
    "quelle": "IBR-Online",
@@ -464,64 +526,6 @@
    "thema": "VOB & Verträge",
    "was": "Beschluss zeigt, wann Auftragnehmer bei Kostenüberschreitung auf eine Entscheidung des Auftraggebers warten muss.",
    "tun": "Prüfe Mehrkosten-Meldungen und Wartepflichten anhand der Entscheidung.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "ChatGPT, Claude oder Copilot? So treffen Sie die richtige Entscheidung",
-   "link": "https://www.impulse.de/organisation/chatgpt-claude-oder-copilot-so-treffen-sie-die-richtige-entscheidung/7645722.html",
-   "quelle": "impulse",
-   "bereich": "Unternehmer",
-   "datum": "2026-12-18T15:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "KI & Digitales",
-   "was": "Die Wahl des KI-Tools hängt davon ab, ob es auf eure Firmendaten zugreifen soll oder nur allgemein helfen muss.",
-   "tun": "Vergleiche Copilot mit ChatGPT für eure internen Abläufe und Datenanbindung.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "BG Bau informiert: Das ändert sich 2027 für Unternehmen",
-   "link": "https://www.bauhandwerk.de/news/bg-bau-informiert-das-aendert-sich-2027-fuer-unternehmen-4465077.html",
-   "quelle": "bauhandwerk",
-   "bereich": "Bau",
-   "datum": "2026-12-15T09:51:09+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Arbeitsschutz",
-   "was": "2027 ändern sich Regeln zu betriebsärztlicher Betreuung, Mindestlohn, Maschinenanforderungen und Defibrillatoren – das betrifft jeden Betrieb.",
-   "tun": "Informiere dich rechtzeitig über die neuen BG-Bau-Vorgaben für 2027.",
-   "frist": "2027-01-01",
-   "gewicht": 3
-  },
-  {
-   "titel": "Abrechnung von Vorauszahlungen am Bau",
-   "link": "https://www.bauprofessor.de/news/abrechnung-von-vorauszahlungen-am-bau/",
-   "quelle": "bauprofessor",
-   "bereich": "Normen & Baurecht",
-   "datum": "2026-12-10T08:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "VOB & Verträge",
-   "was": "Bei vereinbarten Vorauszahlungen musst du am Vertragsende sauber abrechnen und zu viel Gezahltes zurückerstatten.",
-   "tun": "Prüfe laufende Verträge mit Vorauszahlungsklauseln auf Abrechnungspflicht.",
    "frist": null,
    "gewicht": 2
   },
@@ -544,62 +548,63 @@
    ]
   },
   {
-   "titel": "Jahresrückblick 2026: Erste Energy Sharing-Projekte in Deutschland umgesetzt",
-   "link": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-erste-energy-sharing-projekte-in-deutschland-umgesetzt/",
+   "titel": "Abrechnung von Vorauszahlungen am Bau",
+   "link": "https://www.bauprofessor.de/news/abrechnung-von-vorauszahlungen-am-bau/",
+   "quelle": "bauprofessor",
+   "bereich": "Normen & Baurecht",
+   "datum": "2026-12-10T08:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "VOB & Verträge",
+   "was": "Bei vereinbarten Vorauszahlungen musst du am Vertragsende sauber abrechnen und zu viel Gezahltes zurückerstatten.",
+   "tun": "Prüfe laufende Verträge mit Vorauszahlungsklauseln auf Abrechnungspflicht.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Jahresrückblick 2026: VW startet Angebot für Vehicle-to-Grid-Laden",
+   "link": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-vw-startet-angebot-fuer-vehicle-to-grid-laden/",
    "quelle": "pv magazine",
    "bereich": "Photovoltaik",
-   "datum": "2026-12-28T11:41:00+00:00",
+   "datum": "2026-12-29T10:37:00+00:00",
    "gewerke": [
-    "Photovoltaik/Solartechnik",
     "Elektro",
-    "TGA/Energiedienstleister"
+    "Photovoltaik/Solartechnik"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
     "Projektleitung/Bauleitung"
    ],
-   "thema": "Recht & Pflichten",
-   "was": "Erste Energy-Sharing-Projekte nach Paragraf 42c EnWG zeigen praktikable Modelle für gemeinschaftliche PV-Nutzung.",
-   "tun": "Informiere dich über Energy-Sharing-Modelle für künftige Kundenprojekte.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Handwerksbetrieb gründen oder übernehmen: Diese KfW-Förderkredite gibt es 2027",
-   "link": "https://www.handwerksblatt.de/themen-specials/gruendernavi-fuer-gruender/handwerksbetrieb-gruenden-oder-uebernehmen-diese-kfw-foerderkredite-gibt-es-2027",
-   "quelle": "handwerksblatt",
-   "bereich": "Handwerk",
-   "datum": "2026-12-28T09:27:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Förderung",
-   "was": "Für Gründung oder Übernahme 2027 stehen zinsgünstige KfW-Kredite bereit, der Antrag muss vor Vorhabenbeginn gestellt werden.",
-   "tun": "Stelle den KfW-Antrag vor Start des Vorhabens.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Generation Alpha: Digitale Profis mit Angst vor Fehlern im Real Life",
-   "link": "https://www.handwerk-magazin.de/generation-alpha-digitale-profis-mit-grosser-angst-vor-fehlern-im-richtigen-leben-354694/",
-   "quelle": "handwerk magazin",
-   "bereich": "Handwerk",
-   "datum": "2026-12-25T09:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Ausbildung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Die neue Azubi-Generation ist digital affin, aber unsicher im praktischen Tun – das beeinflusst Ausbildungsansätze.",
-   "tun": "Passe Ausbildungsmethoden an digitale Stärken und Praxisängste an.",
+   "thema": "Markt",
+   "was": "Bidirektionale Lade-Tarife wie von VW/Elli zeigen neue Erlösmodelle, nach denen Kunden künftig fragen.",
+   "tun": "Informiere dich über V2G-Angebote für die Kundenberatung.",
    "frist": null,
    "gewicht": 1
+  },
+  {
+   "titel": "Digitale Bauabrechnung für Handwerksbetriebe",
+   "link": "https://allgemeinebauzeitung.de/digitale-bauabrechnung-fuer-handwerksbetriebe-abz/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-29T07:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Büro/Kalkulation",
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "KI & Digitales",
+   "was": "Software mit XRechnung-Funktion und Abstimmungsdokument kann Abrechnung mit Auftraggebern vereinfachen.",
+   "tun": "Prüfe, ob eure Abrechnungssoftware XRechnung und Mengenabstimmung unterstützt.",
+   "frist": null,
+   "gewicht": 2
   },
   {
    "titel": "Smart Home nachrüsten: Worauf es bei der Planung ankommt",
@@ -639,6 +644,42 @@
    ]
   },
   {
+   "titel": "Mutterschutz: Was die Bundesfamilienministerin plant",
+   "link": "https://handwerk.com/politik-und-wirtschaft/mutterschutz-was-die-bundesfamilienministerin-plant",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-23T08:19:37+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Geplanter Mutterschutz für Selbstständige könnte neue Absicherungspflichten für Chefinnen bringen.",
+   "tun": "Verfolge die Gesetzgebung, falls du selbst betroffen sein könntest.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
+   "titel": "Formoptimierte Wärmeübertrager für die Kältetechnik",
+   "link": "https://kaelte-luft-klima.de/klimatechnik/formoptimierte-waermeuebertrager-fuer-die-kaeltetechnik",
+   "quelle": "Kälte Luft Klima",
+   "bereich": "Kälte & Klima",
+   "datum": "2026-12-23T08:00:23+00:00",
+   "gewerke": [
+    "Kälte- und Klimatechnik"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "3D-gedruckte, formoptimierte Wärmeübertrager zeigen im Labor bessere Effizienz – noch Zukunftsmusik, aber Trend beobachten.",
+   "tun": "",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
    "titel": "So steht es um die Ausbildung im Bodenhandwerk",
    "link": "https://www.boden-wand-decke.de/so-steht-es-um-die-ausbildung-im-bodenhandwerk-359213/",
    "quelle": "Boden Wand Decke",
@@ -654,42 +695,6 @@
    "thema": "Personal & Ausbildung",
    "was": "Weniger bestandene Prüfungen bei Parkettlegern zeigen anhaltenden Fachkräftemangel im Bodenhandwerk.",
    "tun": "Prüfe eigene Ausbildungsplätze und Azubi-Werbung für Boden-/Estrichleger.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Inklusion im Handwerk: Betriebe können 5.000 Euro gewinnen",
-   "link": "https://handwerk.com/betriebsfuehrung/inklusion-im-handwerk-5000-euro-fuer-vorzeigebetrieb",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-22T13:22:42+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Förderung",
-   "was": "Betriebe mit gelebter Inklusion können sich um Preisgeld bewerben.",
-   "tun": "Bewirb dich bis zum 1. Februar 2027, falls Inklusion im Betrieb gelebt wird.",
-   "frist": "2027-02-01",
-   "gewicht": 1
-  },
-  {
-   "titel": "ZVSHK stellt Qualitätszeichen ein",
-   "link": "https://www.shk-profi.de/news/zvshk-stellt-qualitaetszeichen-ein-4467351.html",
-   "quelle": "SHK-Profi",
-   "bereich": "SHK",
-   "datum": "2026-12-22T12:58:31+00:00",
-   "gewerke": [
-    "Sanitär/Heizung/Klima (SHK)"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Markt",
-   "was": "Der ZVSHK stellt sein Qualitätszeichen ein – bisherige Zertifizierung entfällt als Verkaufsargument.",
-   "tun": "Prüfe alternative Qualitätsnachweise für deinen Betrieb.",
    "frist": null,
    "gewicht": 2
   },
@@ -731,57 +736,21 @@
    ]
   },
   {
-   "titel": "ift Rosenheim erweitert Anerkennungen",
-   "link": "https://www.gff-magazin.de/ift-rosenheim-erweitert-anerkennungen-338484/",
-   "quelle": "GFF",
-   "bereich": "Fenster & Glas",
-   "datum": "2026-12-21T08:16:12+00:00",
-   "gewerke": [
-    "Fensterbau/Glas"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Markt",
-   "was": "Neue Anerkennungen erleichtern Glasherstellern den Marktzugang in USA und Italien.",
-   "tun": "Prüfe bei Exportplänen die neuen ift-Anerkennungen.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "Mitarbeiterbindung: Wie Vorsorgeangebote von R+V die Arbeitgeberattraktivität stärken",
-   "link": "https://www.impulse.de/personal/mitarbeiterbindung-im-fachkraeftemangel-wie-vorsorgeangebote-von-rv-die-arbeitgeberattraktivitaet-staerken/7645658.html",
+   "titel": "ChatGPT, Claude oder Copilot? So treffen Sie die richtige Entscheidung",
+   "link": "https://www.impulse.de/organisation/chatgpt-claude-oder-copilot-so-treffen-sie-die-richtige-entscheidung/7645722.html",
    "quelle": "impulse",
    "bereich": "Unternehmer",
-   "datum": "2026-12-18T10:00:00+00:00",
+   "datum": "2026-12-18T15:00:00+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung"
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
    ],
-   "thema": "Personal & Ausbildung",
-   "was": "Zuschüsse zu Betriebsrente oder Gesundheitsvorsorge können Mitarbeiter im Betrieb halten.",
-   "tun": "Vergleiche Angebote für betriebliche Vorsorge mit deinem Versicherer.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Dachfenster-Wissen in Theorie und Praxis",
-   "link": "https://www.dach-holzbau.de/news/dachfenster-wissen-in-theorie-und-praxis-4464959.html",
-   "quelle": "dach+holzbau",
-   "bereich": "Dach & Holz",
-   "datum": "2026-12-15T07:37:01+00:00",
-   "gewerke": [
-    "Dachdecker"
-   ],
-   "rollen": [
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Velux bietet Winter-Fortbildungen zu Dachfenstern – nutze die ruhigere Saison für Weiterbildung deiner Monteure.",
-   "tun": "Melde Mitarbeiter für Velux-Schulungen an.",
+   "thema": "KI & Digitales",
+   "was": "Die Wahl des KI-Tools hängt davon ab, ob es auf eure Firmendaten zugreifen soll oder nur allgemein helfen muss.",
+   "tun": "Vergleiche Copilot mit ChatGPT für eure internen Abläufe und Datenanbindung.",
    "frist": null,
    "gewicht": 1
   },
@@ -806,6 +775,46 @@
    "gewicht": 2
   },
   {
+   "titel": "Marktübersicht elektrische Heizstäbe",
+   "link": "https://www.pv-magazine.de/2026/12/29/marktuebersicht-elektrische-heizstaebe-2/",
+   "quelle": "pv magazine",
+   "bereich": "Photovoltaik",
+   "datum": "2026-12-29T09:36:16+00:00",
+   "gewerke": [
+    "Sanitär/Heizung/Klima (SHK)",
+    "Photovoltaik/Solartechnik",
+    "TGA/Energiedienstleister"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Marktübersicht zeigt, welche Heizstab-Kombinationen mit PV, Speicher und Wärmepumpe wirklich zusammenpassen.",
+   "tun": "Nutze die Marktübersicht bei der Auswahl passender Heizstab-Systeme.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "KI und AVA im digitalen Baukostenmanagement",
+   "link": "https://allgemeinebauzeitung.de/ki-und-ava-im-digitalen-baukostenmanagement-abz/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2026-12-29T05:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Büro/Kalkulation",
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "KI & Digitales",
+   "was": "KI-Funktionen in AVA-Software sollen E-Rechnungen automatisch prüfen und Baukosten besser auswerten.",
+   "tun": "Teste, ob KI-Funktionen eurer AVA-Software die Rechnungsprüfung beschleunigen.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
    "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
    "link": "https://iph-academy.learningsuite.io/student/event-plan",
    "quelle": "IPH Academy",
@@ -824,24 +833,97 @@
    ]
   },
   {
-   "titel": "Feiertage 2026 und 2027: So viele stehen uns je Bundesland bevor",
-   "link": "https://www.handwerk-magazin.de/das-sollten-sie-an-feiertagen-beachten-180897/",
+   "titel": "EEG 2027: Kleine Solaranlagen behalten die Einspeisevergütung",
+   "link": "https://www.handwerksblatt.de/betriebsfuehrung/eeg-2027-kleine-solaranlagen-behalten-die-einspeiseverguetung",
+   "quelle": "handwerksblatt",
+   "bereich": "Handwerk",
+   "datum": "2026-12-28T13:39:00+00:00",
+   "gewerke": [
+    "Photovoltaik/Solartechnik",
+    "Elektro"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Förderung",
+   "was": "Kunden mit kleinen Dachanlagen unter 20 kW können weiterhin mit fester Einspeisevergütung kalkulieren.",
+   "tun": "Informiere Kunden über die fortbestehende Einspeisevergütung.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Generation Alpha: Digitale Profis mit Angst vor Fehlern im Real Life",
+   "link": "https://www.handwerk-magazin.de/generation-alpha-digitale-profis-mit-grosser-angst-vor-fehlern-im-richtigen-leben-354694/",
    "quelle": "handwerk magazin",
    "bereich": "Handwerk",
-   "datum": "2026-12-23T15:00:00+00:00",
+   "datum": "2026-12-25T09:00:00+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation",
-    "Projektleitung/Bauleitung"
+    "Ausbildung"
    ],
-   "thema": "Recht & Pflichten",
-   "was": "Feiertagslage je Bundesland beeinflusst Bauzeitenpläne, Personaleinsatz und Lohnabrechnung 2026/27.",
-   "tun": "Plane Projektzeiten und Urlaub rechtzeitig um die Feiertage herum.",
+   "thema": "Personal & Ausbildung",
+   "was": "Die neue Azubi-Generation ist digital affin, aber unsicher im praktischen Tun – das beeinflusst Ausbildungsansätze.",
+   "tun": "Passe Ausbildungsmethoden an digitale Stärken und Praxisängste an.",
    "frist": null,
    "gewicht": 1
+  },
+  {
+   "titel": "Inklusion im Handwerk: Betriebe können 5.000 Euro gewinnen",
+   "link": "https://handwerk.com/betriebsfuehrung/inklusion-im-handwerk-5000-euro-fuer-vorzeigebetrieb",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-22T13:22:42+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Förderung",
+   "was": "Betriebe mit gelebter Inklusion können sich um Preisgeld bewerben.",
+   "tun": "Bewirb dich bis zum 1. Februar 2027, falls Inklusion im Betrieb gelebt wird.",
+   "frist": "2027-02-01",
+   "gewicht": 1
+  },
+  {
+   "titel": "ZVSHK stellt Qualitätszeichen ein",
+   "link": "https://www.shk-profi.de/news/zvshk-stellt-qualitaetszeichen-ein-4467351.html",
+   "quelle": "SHK-Profi",
+   "bereich": "SHK",
+   "datum": "2026-12-22T12:58:31+00:00",
+   "gewerke": [
+    "Sanitär/Heizung/Klima (SHK)"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Markt",
+   "was": "Der ZVSHK stellt sein Qualitätszeichen ein – bisherige Zertifizierung entfällt als Verkaufsargument.",
+   "tun": "Prüfe alternative Qualitätsnachweise für deinen Betrieb.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Bäder im denkmalgeschützten Grandhotel: Abdichtung, Wärme, Licht",
@@ -883,96 +965,20 @@
    "gewicht": 2
   },
   {
-   "titel": "Auftragsbestand stabil – Stimmung wieder eingetrübt",
-   "link": "https://www.ikz.de/detail/news/detail/auftragsbestand-stabil-stimmung-wieder-eingetruebt/",
-   "quelle": "IKZ",
-   "bereich": "SHK",
-   "datum": "2026-12-22T07:00:00+00:00",
+   "titel": "ift Rosenheim erweitert Anerkennungen",
+   "link": "https://www.gff-magazin.de/ift-rosenheim-erweitert-anerkennungen-338484/",
+   "quelle": "GFF",
+   "bereich": "Fenster & Glas",
+   "datum": "2026-12-21T08:16:12+00:00",
    "gewerke": [
-    "Sanitär/Heizung/Klima (SHK)"
+    "Fensterbau/Glas"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung"
    ],
    "thema": "Markt",
-   "was": "Auftragslage im SHK-Bereich bleibt stabil, Stimmung trübt sich aber wieder leicht ein.",
-   "tun": "",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
-   "titel": "Meisterprämie in Niedersachsen bis 2032 verlängert",
-   "link": "https://handwerk.com/politik-und-wirtschaft/meisterpraemie-in-niedersachsen-bis-2032-verlaengert",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-21T15:47:26+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Ausbildung"
-   ],
-   "thema": "Förderung",
-   "was": "Meister in Niedersachsen können weiterhin eine Prämie beantragen, müssen aber eine neue Antragsfrist einhalten.",
-   "tun": "Informiere dich über die aktuelle Antragsfrist bei der zuständigen Stelle.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "BG BAU: Änderungen 2027 für Unternehmen",
-   "link": "https://www.shk-profi.de/news/bg-bau-aenderungen-2027-fuer-unternehmen-4466608.html",
-   "quelle": "SHK-Profi",
-   "bereich": "SHK",
-   "datum": "2026-12-21T10:31:19+00:00",
-   "gewerke": [
-    "Alle Gewerke",
-    "Sanitär/Heizung/Klima (SHK)"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "2027 ändern sich Pflichten der BG BAU, die auch SHK-Betriebe direkt betreffen.",
-   "tun": "Verfolge die konkreten BG-BAU-Änderungen für 2027 und plane rechtzeitig.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Effizientere Wärmepumpen können Netzausbau begrenzen",
-   "link": "https://kaelte-luft-klima.de/klimatechnik/effizientere-waermepumpen-koennen-netzausbau-begrenzen",
-   "quelle": "Kälte Luft Klima",
-   "bereich": "Kälte & Klima",
-   "datum": "2026-12-21T08:00:23+00:00",
-   "gewerke": [
-    "TGA/Energiedienstleister"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Effizientere Wärmepumpen könnten künftigen Netzausbaubedarf und damit Anschlusskosten senken.",
-   "tun": "Beachte Effizienzklassen bei der Wärmepumpen-Beratung deiner Kunden.",
+   "was": "Neue Anerkennungen erleichtern Glasherstellern den Marktzugang in USA und Italien.",
+   "tun": "Prüfe bei Exportplänen die neuen ift-Anerkennungen.",
    "frist": null,
    "gewicht": 1
   },
@@ -1014,6 +1020,24 @@
    ]
   },
   {
+   "titel": "Mitarbeiterbindung: Wie Vorsorgeangebote von R+V die Arbeitgeberattraktivität stärken",
+   "link": "https://www.impulse.de/personal/mitarbeiterbindung-im-fachkraeftemangel-wie-vorsorgeangebote-von-rv-die-arbeitgeberattraktivitaet-staerken/7645658.html",
+   "quelle": "impulse",
+   "bereich": "Unternehmer",
+   "datum": "2026-12-18T10:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Personal & Ausbildung",
+   "was": "Zuschüsse zu Betriebsrente oder Gesundheitsvorsorge können Mitarbeiter im Betrieb halten.",
+   "tun": "Vergleiche Angebote für betriebliche Vorsorge mit deinem Versicherer.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
    "titel": "Schöck übernimmt Philippgruppe zum 1. Januar 2027",
    "link": "https://www.bft-international.com/de/news/schoeck-uebernimmt-philippgruppe-zum-1-januar-2027-4466279.html",
    "quelle": "BFT",
@@ -1031,25 +1055,6 @@
    "tun": "Kläre mit deinem Lieferanten, ob sich Bestellwege oder Konditionen ändern.",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "Das ändert sich 2027: Diese Stichtage solltest du kennen",
-   "link": "https://www.impulse.de/organisation/neue-gesetze-2027/7645614.html",
-   "quelle": "impulse",
-   "bereich": "Unternehmer",
-   "datum": "2026-12-17T08:59:24+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "E-Rechnungspflicht und weitere Stichtage 2027 betreffen Buchhaltung und Verwaltung im Betrieb.",
-   "tun": "Prüfe, welche Fristen 2027 deinen Betrieb konkret betreffen.",
-   "frist": "2027-01-01",
-   "gewicht": 2
   },
   {
    "titel": "Baugeld in der Krise: Wann Geschäftsführer strafbar werden",
@@ -1070,25 +1075,23 @@
    "gewicht": 3
   },
   {
-   "titel": "Jahresrückblick 2026: Stimmen der Energiewende – Bundesnetzagentur-Vize Barbie Haller über steigende Netzkosten und Prosumer-Beiträge",
-   "link": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-stimmen-der-energiewende-bundesnetzagentur-vize-barbie-haller-ueber-steigende-netzkosten-und-prosumer-beitraege/",
+   "titel": "Jahresrückblick 2026: Was hinter den Preisspitzen an der Strombörse steckt",
+   "link": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-was-hinter-den-preisspitzen-an-der-stromboerse-steckt/",
    "quelle": "pv magazine",
    "bereich": "Photovoltaik",
-   "datum": "2026-12-28T08:20:00+00:00",
+   "datum": "2026-12-29T08:43:00+00:00",
    "gewerke": [
     "Photovoltaik/Solartechnik",
-    "TGA/Energiedienstleister",
-    "Elektro"
+    "TGA/Energiedienstleister"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
+    "Inhaber/Geschäftsführung"
    ],
    "thema": "Markt",
-   "was": "Standardisierte Netzanschlussregeln für Speicher könnten Planung und Kalkulation von Speicherprojekten künftig vereinfachen.",
-   "tun": "Verfolge die Diskussion um Netzanschlussstandards für Batteriespeicher.",
+   "was": "Abendliche Strompreisspitzen machen Speicher- und Lastmanagement-Lösungen für Kunden interessanter.",
+   "tun": "",
    "frist": null,
-   "gewicht": 2
+   "gewicht": 1
   },
   {
    "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
@@ -1109,42 +1112,62 @@
    ]
   },
   {
-   "titel": "AgNes-Festlegung der Bundesnetzagentur erlassen",
-   "link": "https://www.solarserver.de/2026/12/23/agnes-festlegung-der-bundesnetzagentur-erlassen/",
-   "quelle": "Solarserver",
-   "bereich": "Photovoltaik",
-   "datum": "2026-12-23T11:38:00+00:00",
-   "gewerke": [
-    "Photovoltaik/Solartechnik",
-    "TGA/Energiedienstleister"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Ab 2029 müssen Betreiber größerer PV- und Windanlagen sich an Netzkosten beteiligen, private PV bleibt außen vor.",
-   "tun": "Informiere Kunden mit größeren Anlagen über künftige Netzentgelt-Pflicht.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Unfallversicherung via Berufsgenossenschaft: Wirklich versichert?",
-   "link": "https://www.handwerk-magazin.de/berufsgenossenschaft-versichert-sind-meist-nur-die-anderen-354177/",
-   "quelle": "handwerk magazin",
+   "titel": "Körperlich arbeiten und fit bleiben: Welcher Ausgleich im Handwerk hilft",
+   "link": "https://www.handwerksblatt.de/betriebsfuehrung/koerperlich-arbeiten-und-fit-bleiben-welcher-ausgleich-im-handwerk-hilft",
+   "quelle": "handwerksblatt",
    "bereich": "Handwerk",
-   "datum": "2026-12-23T09:00:00+00:00",
+   "datum": "2026-12-28T11:38:00+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
+    "Monteur/Facharbeiter",
     "Inhaber/Geschäftsführung"
    ],
-   "thema": "Recht & Pflichten",
-   "was": "Selbstständige Handwerker sind nicht automatisch über die Berufsgenossenschaft unfallversichert – Vereinbarung nötig.",
-   "tun": "Prüfe eigenen Unfallversicherungsschutz bei der Berufsgenossenschaft.",
+   "thema": "Arbeitsschutz",
+   "was": "Einseitige körperliche Belastung durch Knien, Heben oder Überkopfarbeit lässt sich mit gezielten Übungen ausgleichen.",
+   "tun": "Biete Mitarbeitenden passende Ausgleichsübungen im Arbeitsalltag an.",
    "frist": null,
-   "gewicht": 3
+   "gewicht": 2
+  },
+  {
+   "titel": "Wie die Photovoltaik mehr Wintersonne in Strom umwandelt",
+   "link": "https://www.solarserver.de/2026/12/28/wie-die-photovoltaik-mehr-wintersonne-in-strom-umwandelt/",
+   "quelle": "Solarserver",
+   "bereich": "Photovoltaik",
+   "datum": "2026-12-28T11:00:00+00:00",
+   "gewerke": [
+    "Photovoltaik/Solartechnik"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Senkrecht montierte Module an Südfassaden liefern im Winter laut Verband bis zu 40 Prozent mehr Ertrag.",
+   "tun": "Prüfe Fassadenmontage als Option für bessere Winterausbeute.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Feiertage 2026 und 2027: So viele stehen uns je Bundesland bevor",
+   "link": "https://www.handwerk-magazin.de/das-sollten-sie-an-feiertagen-beachten-180897/",
+   "quelle": "handwerk magazin",
+   "bereich": "Handwerk",
+   "datum": "2026-12-23T15:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Feiertagslage je Bundesland beeinflusst Bauzeitenpläne, Personaleinsatz und Lohnabrechnung 2026/27.",
+   "tun": "Plane Projektzeiten und Urlaub rechtzeitig um die Feiertage herum.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "VOB Teil B in der Praxis",
@@ -1162,25 +1185,6 @@
    "thema": "VOB & Verträge",
    "was": "Fehlerhafte Abschlagsrechnungen können Zahlungsverzug und Streit über Prüfbarkeit auslösen.",
    "tun": "Prüfe Abschlagsrechnungen auf VOB-konforme Nachvollziehbarkeit vor Versand.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Kernelemente des seriellen Bauens in die Technische Gebäudeausrüstung bringen",
-   "link": "https://www.tga-praxis.de/news/serielles-bauen-wilo.html",
-   "quelle": "TGA-Praxis",
-   "bereich": "TGA",
-   "datum": "2026-12-22T05:00:00+00:00",
-   "gewerke": [
-    "TGA/Energiedienstleister"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Serielles Bauen mit vorgefertigten TGA-Modulen kann Montagezeiten und Fehlerquoten senken.",
-   "tun": "Prüfe, ob serielle Module für eure Projekte infrage kommen.",
    "frist": null,
    "gewicht": 2
   },
@@ -1203,6 +1207,43 @@
    ]
   },
   {
+   "titel": "Auftragsbestand stabil – Stimmung wieder eingetrübt",
+   "link": "https://www.ikz.de/detail/news/detail/auftragsbestand-stabil-stimmung-wieder-eingetruebt/",
+   "quelle": "IKZ",
+   "bereich": "SHK",
+   "datum": "2026-12-22T07:00:00+00:00",
+   "gewerke": [
+    "Sanitär/Heizung/Klima (SHK)"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Markt",
+   "was": "Auftragslage im SHK-Bereich bleibt stabil, Stimmung trübt sich aber wieder leicht ein.",
+   "tun": "",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
+   "titel": "Meisterprämie in Niedersachsen bis 2032 verlängert",
+   "link": "https://handwerk.com/politik-und-wirtschaft/meisterpraemie-in-niedersachsen-bis-2032-verlaengert",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-21T15:47:26+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Ausbildung"
+   ],
+   "thema": "Förderung",
+   "was": "Meister in Niedersachsen können weiterhin eine Prämie beantragen, müssen aber eine neue Antragsfrist einhalten.",
+   "tun": "Informiere dich über die aktuelle Antragsfrist bei der zuständigen Stelle.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
    "titel": "E-Rechnungspicht ab 2027: Übergangsfrist verlängert",
    "link": "https://www.boden-wand-decke.de/e-rechnungspicht-ab-2027-uebergangsfrist-verlaengert-359193/",
    "quelle": "Boden Wand Decke",
@@ -1222,40 +1263,59 @@
    "gewicht": 2
   },
   {
-   "titel": "Leistung 2026, Abrechnung 2027: Ist eine E-Rechnung Pflicht?",
-   "link": "https://handwerk.com/steuern-und-finanzen/leistung-2026-abrechnung-2027-ist-eine-e-rechnung-pflicht",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-21T12:44:28+00:00",
+   "titel": "BG BAU: Änderungen 2027 für Unternehmen",
+   "link": "https://www.shk-profi.de/news/bg-bau-aenderungen-2027-fuer-unternehmen-4466608.html",
+   "quelle": "SHK-Profi",
+   "bereich": "SHK",
+   "datum": "2026-12-21T10:31:19+00:00",
    "gewerke": [
-    "Alle Gewerke"
+    "Alle Gewerke",
+    "Sanitär/Heizung/Klima (SHK)"
    ],
    "rollen": [
-    "Büro/Kalkulation",
-    "Inhaber/Geschäftsführung"
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
    ],
    "thema": "Recht & Pflichten",
-   "was": "Klärt, ob für 2026 erbrachte, aber 2027 abgerechnete Leistungen die E-Rechnungspflicht schon gilt.",
-   "tun": "Prüfe mit Steuerberater deine Übergangsfälle bei Leistungszeitraum 2026.",
-   "frist": "2027-01-01",
+   "was": "2027 ändern sich Pflichten der BG BAU, die auch SHK-Betriebe direkt betreffen.",
+   "tun": "Verfolge die konkreten BG-BAU-Änderungen für 2027 und plane rechtzeitig.",
+   "frist": null,
    "gewicht": 2
   },
   {
-   "titel": "run4dev: Einsatzplanung vom Büro bis zur Baustelle",
-   "link": "https://www.ikz.de/detail/news/detail/run4dev-einsatzplanung-vom-buero-bis-zur-baustelle/",
-   "quelle": "IKZ",
-   "bereich": "SHK",
-   "datum": "2026-12-21T11:12:00+00:00",
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
     "Büro/Kalkulation",
-    "Inhaber/Geschäftsführung"
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
+   "titel": "Effizientere Wärmepumpen können Netzausbau begrenzen",
+   "link": "https://kaelte-luft-klima.de/klimatechnik/effizientere-waermepumpen-koennen-netzausbau-begrenzen",
+   "quelle": "Kälte Luft Klima",
+   "bereich": "Kälte & Klima",
+   "datum": "2026-12-21T08:00:23+00:00",
+   "gewerke": [
+    "TGA/Energiedienstleister"
    ],
-   "thema": "KI & Digitales",
-   "was": "Neue Software für Einsatzplanung und Zeiterfassung hilft kleinen Teams, Doppelbelegungen zu vermeiden.",
-   "tun": "Teste das Tool für deine Personal- und Geräteplanung.",
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Effizientere Wärmepumpen könnten künftigen Netzausbaubedarf und damit Anschlusskosten senken.",
+   "tun": "Beachte Effizienzklassen bei der Wärmepumpen-Beratung deiner Kunden.",
    "frist": null,
    "gewicht": 1
   },
@@ -1279,9 +1339,47 @@
    "gewicht": 3
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
+   "titel": "Das ändert sich 2027: Diese Stichtage solltest du kennen",
+   "link": "https://www.impulse.de/organisation/neue-gesetze-2027/7645614.html",
+   "quelle": "impulse",
+   "bereich": "Unternehmer",
+   "datum": "2026-12-17T08:59:24+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "E-Rechnungspflicht und weitere Stichtage 2027 betreffen Buchhaltung und Verwaltung im Betrieb.",
+   "tun": "Prüfe, welche Fristen 2027 deinen Betrieb konkret betreffen.",
+   "frist": "2027-01-01",
+   "gewicht": 2
+  },
+  {
+   "titel": "Jahresrückblick 2026: Batteriespeicher werden Gaskraftwerke bis 2035 nicht vollständig ersetzen können",
+   "link": "https://www.pv-magazine.de/2026/12/29/jahresrueckblick-2026-batteriespeicher-werden-gaskraftwerke-bis-2035-nicht-vollstaendig-ersetzen-koennen/",
+   "quelle": "pv magazine",
+   "bereich": "Photovoltaik",
+   "datum": "2026-12-29T07:00:00+00:00",
+   "gewerke": [
+    "Photovoltaik/Solartechnik",
+    "TGA/Energiedienstleister"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Markt",
+   "was": "Batteriespeicher ersetzen Gaskraftwerke laut Analysten bis 2035 nicht vollständig – Versorgungssicherheit bleibt Thema.",
+   "tun": "",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
    "aktiv": true,
    "bereich": "IPH",
    "thema": "IPH",
@@ -1295,6 +1393,137 @@
     "Monteur/Facharbeiter",
     "Ausbildung"
    ]
+  },
+  {
+   "titel": "Handwerksbetrieb gründen oder übernehmen: Diese KfW-Förderkredite gibt es 2027",
+   "link": "https://www.handwerksblatt.de/themen-specials/gruendernavi-fuer-gruender/handwerksbetrieb-gruenden-oder-uebernehmen-diese-kfw-foerderkredite-gibt-es-2027",
+   "quelle": "handwerksblatt",
+   "bereich": "Handwerk",
+   "datum": "2026-12-28T09:27:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Förderung",
+   "was": "Für Gründung oder Übernahme 2027 stehen zinsgünstige KfW-Kredite bereit, der Antrag muss vor Vorhabenbeginn gestellt werden.",
+   "tun": "Stelle den KfW-Antrag vor Start des Vorhabens.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Unfallversicherung via Berufsgenossenschaft: Wirklich versichert?",
+   "link": "https://www.handwerk-magazin.de/berufsgenossenschaft-versichert-sind-meist-nur-die-anderen-354177/",
+   "quelle": "handwerk magazin",
+   "bereich": "Handwerk",
+   "datum": "2026-12-23T09:00:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Selbstständige Handwerker sind nicht automatisch über die Berufsgenossenschaft unfallversichert – Vereinbarung nötig.",
+   "tun": "Prüfe eigenen Unfallversicherungsschutz bei der Berufsgenossenschaft.",
+   "frist": null,
+   "gewicht": 3
+  },
+  {
+   "titel": "VEFK und Betriebsleiter: Kein Automatismus",
+   "link": "https://www.elektro.net/130245/vefk-und-betriebsleiter-kein-automatismus/",
+   "quelle": "elektro.net",
+   "bereich": "Elektro",
+   "datum": "2026-12-23T07:00:00+00:00",
+   "gewerke": [
+    "Elektro"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Betriebsleiter und VEFK sind rechtlich getrennte Rollen mit unterschiedlicher Verantwortung – nicht automatisch dieselbe Person.",
+   "tun": "Kläre schriftlich, wer VEFK-Aufgaben und wer Betriebsleiterpflichten trägt.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Leistung 2026, Abrechnung 2027: Ist eine E-Rechnung Pflicht?",
+   "link": "https://handwerk.com/steuern-und-finanzen/leistung-2026-abrechnung-2027-ist-eine-e-rechnung-pflicht",
+   "quelle": "handwerk.com",
+   "bereich": "Handwerk",
+   "datum": "2026-12-21T12:44:28+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Büro/Kalkulation",
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Klärt, ob für 2026 erbrachte, aber 2027 abgerechnete Leistungen die E-Rechnungspflicht schon gilt.",
+   "tun": "Prüfe mit Steuerberater deine Übergangsfälle bei Leistungszeitraum 2026.",
+   "frist": "2027-01-01",
+   "gewicht": 2
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
+   "titel": "Abdichtung im Bad: 8 Hersteller nennen die Schwachstellen",
+   "link": "https://www.boden-wand-decke.de/abdichtung-im-bad-8-hersteller-nennen-die-schwachstellen-359178/",
+   "quelle": "Boden Wand Decke",
+   "bereich": "Ausbau & Maler",
+   "datum": "2026-12-21T11:24:32+00:00",
+   "gewerke": [
+    "Fliesen- und Bodenleger",
+    "Innenausbau/Trockenbau"
+   ],
+   "rollen": [
+    "Monteur/Facharbeiter",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "Typische Schwachstellen bei Bad-Abdichtung zeigen, wo Ausführungsfehler zu teuren Folgeschäden führen.",
+   "tun": "Prüfe Ecken, Abläufe und Bewegungsfugen vor dem Belegen.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "run4dev: Einsatzplanung vom Büro bis zur Baustelle",
+   "link": "https://www.ikz.de/detail/news/detail/run4dev-einsatzplanung-vom-buero-bis-zur-baustelle/",
+   "quelle": "IKZ",
+   "bereich": "SHK",
+   "datum": "2026-12-21T11:12:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Büro/Kalkulation",
+    "Inhaber/Geschäftsführung"
+   ],
+   "thema": "KI & Digitales",
+   "was": "Neue Software für Einsatzplanung und Zeiterfassung hilft kleinen Teams, Doppelbelegungen zu vermeiden.",
+   "tun": "Teste das Tool für deine Personal- und Geräteplanung.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Praxisseminare von Baunach zu „rendeMIX“",
@@ -1335,49 +1564,9 @@
    "gewicht": 1
   },
   {
-   "titel": "Jahresrückblick 2026: Änderungen im EEG und Netzanschlusspaket im Detail",
-   "link": "https://www.pv-magazine.de/2026/12/28/jahresrueckblick-2026-aenderungen-im-eeg-und-netzanschlusspaket-im-detail/",
-   "quelle": "pv magazine",
-   "bereich": "Photovoltaik",
-   "datum": "2026-12-28T07:08:00+00:00",
-   "gewerke": [
-    "Photovoltaik/Solartechnik",
-    "Elektro",
-    "TGA/Energiedienstleister"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Neue EEG-Regelungen zum Netzanschluss können Fristen und Vorgaben für PV- und Speicherprojekte ändern – Bundestag entscheidet bald.",
-   "tun": "Informiere dich über die Bundestagsentscheidung und prüfe laufende Projekte auf Auswirkungen.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "VEFK und Betriebsleiter: Kein Automatismus",
-   "link": "https://www.elektro.net/130245/vefk-und-betriebsleiter-kein-automatismus/",
-   "quelle": "elektro.net",
-   "bereich": "Elektro",
-   "datum": "2026-12-23T07:00:00+00:00",
-   "gewerke": [
-    "Elektro"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Betriebsleiter und VEFK sind rechtlich getrennte Rollen mit unterschiedlicher Verantwortung – nicht automatisch dieselbe Person.",
-   "tun": "Kläre schriftlich, wer VEFK-Aufgaben und wer Betriebsleiterpflichten trägt.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
    "aktiv": true,
    "bereich": "IPH",
    "thema": "IPH",
@@ -1391,140 +1580,6 @@
     "Monteur/Facharbeiter",
     "Ausbildung"
    ]
-  },
-  {
-   "titel": "\"Zwischen den Jahren\" arbeiten: Diese Rechte stehen Mitarbeitern zu",
-   "link": "https://www.handwerk-magazin.de/welche-rechte-haben-arbeitnehmer-zwischen-den-jahren-180888/",
-   "quelle": "handwerk magazin",
-   "bereich": "Handwerk",
-   "datum": "2026-12-21T16:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Auch zwischen den Jahren gelten normale Arbeitsrechte – Überstunden, Zuschläge und Urlaubsansprüche sind zu beachten.",
-   "tun": "Prüfe Dienstpläne und Zuschlagsregelungen für die Tage zwischen den Jahren.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Abdichtung im Bad: 8 Hersteller nennen die Schwachstellen",
-   "link": "https://www.boden-wand-decke.de/abdichtung-im-bad-8-hersteller-nennen-die-schwachstellen-359178/",
-   "quelle": "Boden Wand Decke",
-   "bereich": "Ausbau & Maler",
-   "datum": "2026-12-21T11:24:32+00:00",
-   "gewerke": [
-    "Fliesen- und Bodenleger",
-    "Innenausbau/Trockenbau"
-   ],
-   "rollen": [
-    "Monteur/Facharbeiter",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Typische Schwachstellen bei Bad-Abdichtung zeigen, wo Ausführungsfehler zu teuren Folgeschäden führen.",
-   "tun": "Prüfe Ecken, Abläufe und Bewegungsfugen vor dem Belegen.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "BG BAU: Das ändert sich 2027 für Unternehmen",
-   "link": "https://www.ikz.de/detail/news/detail/bg-bau-das-aendert-sich-2027-fuer-unternehmen/",
-   "quelle": "IKZ",
-   "bereich": "SHK",
-   "datum": "2026-12-21T07:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "BG BAU ändert 2027 Regelungen, die Beiträge, Meldungen oder Pflichten für Betriebe betreffen.",
-   "tun": "Informiere dich über die konkreten Änderungen bei der BG BAU.",
-   "frist": "2027-01-01",
-   "gewicht": 3
-  },
-  {
-   "titel": "Zweites SOKA-BAU-Urteil trifft weitere Betriebe",
-   "link": "https://handwerk.com/recht/zweites-soka-bau-urteil-trifft-weitere-betriebe",
-   "quelle": "handwerk.com",
-   "bereich": "Handwerk",
-   "datum": "2026-12-18T05:12:42+00:00",
-   "gewerke": [
-    "Tiefbau"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Auch Kamerainspektionen von Rohren und Kanälen gelten jetzt als SOKA-BAU-pflichtige Bauleistung.",
-   "tun": "Prüfe mit Steuerberater, ob dein Betrieb jetzt SOKA-BAU-beitragspflichtig wird.",
-   "frist": null,
-   "gewicht": 3
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
-   "titel": "Heizungsmarkt erholt sich",
-   "link": "https://www.shk-profi.de/news/heizungsmarkt-erholt-sich-4465995.html",
-   "quelle": "SHK-Profi",
-   "bereich": "SHK",
-   "datum": "2026-12-17T10:09:22+00:00",
-   "gewerke": [
-    "Sanitär/Heizung/Klima (SHK)"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Markt",
-   "was": "Die Nachfrage nach Heizungen zieht wieder an, auch dank BEG-Förderung – plane Kapazitäten entsprechend.",
-   "tun": "Prüfe Auftragslage und Personalplanung für steigende Nachfrage.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "BWP überarbeitet Leitfäden zur Wärmepumpenplanung",
-   "link": "https://kaelte-luft-klima.de/klimatechnik/bwp-ueberarbeitet-leitfaeden-zur-waermepumpenplanung",
-   "quelle": "Kälte Luft Klima",
-   "bereich": "Kälte & Klima",
-   "datum": "2026-12-17T08:00:23+00:00",
-   "gewerke": [
-    "Sanitär/Heizung/Klima (SHK)",
-    "TGA/Energiedienstleister"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Aktualisierte Leitfäden helfen bei korrekter Planung und Förderrechnung von Wärmepumpen, auch für MFH-Eigentümer.",
-   "tun": "Nutze die neuen BWP-Leitfäden bei der nächsten Wärmepumpenplanung.",
-   "frist": null,
-   "gewicht": 2
   },
   {
    "titel": "Die neue UVgO: Kürzer, freier – aber auch besser?",
@@ -1544,42 +1599,6 @@
    "tun": "Informiere dich über die neuen Vergaberegeln vor der nächsten Ausschreibung.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "So arbeitest du und dein Team konzentriert, ohne Kunden zu verärgern",
-   "link": "https://www.impulse.de/organisation/praxistipps-konzentriert-arbeiten-plus/7645087.html",
-   "quelle": "impulse",
-   "bereich": "Unternehmer",
-   "datum": "2026-12-15T08:56:49+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Praxisbeispiele zeigen, wie du Team-Fokus und Kundenerreichbarkeit gleichzeitig organisierst.",
-   "tun": "Teste feste Zeitfenster für konzentriertes Arbeiten im Team.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Bei Mängelfolgeschäden beginnt die Verjährung mit Abnahme!",
@@ -1642,6 +1661,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Ausschreibung erkennbar riskant: Kein Nachtrag für höheren Aufwand!",
    "link": "https://www.ibr-online.de/IBRUrteile/index.php?S_ID=318028",
    "quelle": "IBR-Online",
@@ -1659,24 +1696,6 @@
    "tun": "Kalkuliere Risiken in Ausschreibungen von Anfang an ein, statt auf Nachträge zu hoffen.",
    "frist": null,
    "gewicht": 3
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   }
  ]
 }
