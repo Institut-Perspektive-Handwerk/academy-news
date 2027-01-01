@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-31T23:37+00:00",
- "anzahl": 57,
+ "stand": "2027-01-01T06:56+00:00",
+ "anzahl": 53,
  "gewerke": [
   "Alle Gewerke",
   "Sanitär/Heizung/Klima (SHK)",
@@ -70,6 +70,26 @@
  ],
  "news": [
   {
+   "titel": "Dauergerüstanker für neue Fassadenkonstruktionen",
+   "link": "https://allgemeinebauzeitung.de/dauergeruestanker-fuer-neue-fassadenkonstruktionen-abz/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2027-01-01T05:00:00+00:00",
+   "gewerke": [
+    "Gerüstbau",
+    "Stuckateur/Fassade"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "DIBt-zugelassenes Dauergerüstanker-System bietet neue Optionen für Fassadenbefestigung und -begrünung.",
+   "tun": "Prüfe das System für anstehende Fassadenprojekte mit Begrünung.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
    "titel": "Jahresrückblick 2026: Dunkelflaute lässt Strompreis auf Höchstwert von 994,19 Euro pro Megawattstunde steigen",
    "link": "https://www.pv-magazine.de/2026/12/31/jahresrueckblick-2026-dunkelflaute-laesst-strompreis-auf-hoechstwert-von-99419-euro-pro-megawattstunde-steigen/",
    "quelle": "pv magazine",
@@ -127,25 +147,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Cyberresilienz: Unternehmen brauchen hohe Angriffshürden",
-   "link": "https://www.mittelstandswiki.de/2026/12/cyber-resilienz-unternehmen-brauchen-hohe-angriffshuerden/",
-   "quelle": "Mittelstandswiki",
-   "bereich": "KI & Digitales",
-   "datum": "2026-12-23T08:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "KI & Digitales",
-   "was": "Cyberangriffe treffen zunehmend auch kleinere Betriebe – aktive Abwehrstrategien schützen Daten und Betrieb.",
-   "tun": "Prüfe IT-Sicherheitsmaßnahmen und sensibilisiere dein Team.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
    "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
    "link": "https://www.youtube.com/@institutperspektivehandwerk",
    "quelle": "IPH Podcast",
@@ -164,21 +165,21 @@
    ]
   },
   {
-   "titel": "SOLL-IST-Vergleich als Instrument der Bauablaufsteuerung",
-   "link": "https://www.bauprofessor.de/news/soll-ist-vergleich-als-instrument-der-bauablaufsteuerung/",
-   "quelle": "bauprofessor",
-   "bereich": "Normen & Baurecht",
-   "datum": "2026-12-16T08:00:00+00:00",
+   "titel": "Cyberresilienz: Unternehmen brauchen hohe Angriffshürden",
+   "link": "https://www.mittelstandswiki.de/2026/12/cyber-resilienz-unternehmen-brauchen-hohe-angriffshuerden/",
+   "quelle": "Mittelstandswiki",
+   "bereich": "KI & Digitales",
+   "datum": "2026-12-23T08:00:00+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Projektleitung/Bauleitung",
-    "Inhaber/Geschäftsführung"
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
    ],
-   "thema": "Normen & Technik",
-   "was": "Laufender SOLL-IST-Vergleich hilft, Terminabweichungen auf der Baustelle früh zu erkennen statt erst danach zu reagieren.",
-   "tun": "Prüfe, ob dein Bauablauf regelmäßig mit dem Plan abgeglichen wird.",
+   "thema": "KI & Digitales",
+   "was": "Cyberangriffe treffen zunehmend auch kleinere Betriebe – aktive Abwehrstrategien schützen Daten und Betrieb.",
+   "tun": "Prüfe IT-Sicherheitsmaßnahmen und sensibilisiere dein Team.",
    "frist": null,
    "gewicht": 2
   },
@@ -356,26 +357,6 @@
    ]
   },
   {
-   "titel": "Abrechnung von Vorauszahlungen am Bau",
-   "link": "https://www.bauprofessor.de/news/abrechnung-von-vorauszahlungen-am-bau/",
-   "quelle": "bauprofessor",
-   "bereich": "Normen & Baurecht",
-   "datum": "2026-12-10T08:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "VOB & Verträge",
-   "was": "Bei vereinbarten Vorauszahlungen musst du am Vertragsende sauber abrechnen und zu viel Gezahltes zurückerstatten.",
-   "tun": "Prüfe laufende Verträge mit Vorauszahlungsklauseln auf Abrechnungspflicht.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
    "titel": "Effizienzklasse A durch Wärmepumpen im Mehrfamilienhaus",
    "link": "https://www.pv-magazine.de/2026/12/31/effizienzklasse-a-durch-waermepumpen-im-mehrfamilienhaus/",
    "quelle": "pv magazine",
@@ -435,24 +416,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Partnerschaft: Ventomaxx und GC-Gruppe",
    "link": "https://www.shk-profi.de/news/partnerschaft-zwischen-ventomaxx-und-gc-gruppe-4467811.html",
    "quelle": "SHK-Profi",
@@ -471,6 +434,24 @@
    "tun": "Kläre neue Lieferwege und Konditionen mit deinem GC-Großhändler.",
    "frist": null,
    "gewicht": 1
+  },
+  {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Diese Branchenmindestlöhne gelten 2027 im Handwerk",
@@ -530,44 +511,6 @@
    "gewicht": 2
   },
   {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
-   "titel": "Neue VDI 6008 Blatt 1: Planung barrierefreier Gebäude",
-   "link": "https://www.bauprofessor.de/news/neue-vdi-6008-blatt-1-planung-barrierefreie-gebaeude/",
-   "quelle": "bauprofessor",
-   "bereich": "Normen & Baurecht",
-   "datum": "2026-12-09T08:00:00+00:00",
-   "gewerke": [
-    "Architektur/Planung",
-    "TGA/Energiedienstleister"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Normen & Technik",
-   "was": "Neue Planungsgrundlage für barrierefreie Gebäude ergänzt die Anforderungen der DIN 18040.",
-   "tun": "Beachte die neue VDI 6008 bei Planung barrierefreier Bauten.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
    "titel": "QBE-Auswertung verzeichnet immer mehr Brände von Photovoltaik-Anlagen",
    "link": "https://www.solarserver.de/2026/12/30/qbe-auswertung-immer-mehr-braende-von-photovoltaik-anlagen/",
    "quelle": "Solarserver",
@@ -585,6 +528,24 @@
    "tun": "Prüfe DC-Steckverbindungen bei Montage und Wartung besonders sorgfältig.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Toyota Hilux BEV: E-Pick-up mit Allrad-Antrieb und wenig Reichweite",
@@ -625,24 +586,6 @@
    "gewicht": 2
   },
   {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Mutterschutz: Was die Bundesfamilienministerin plant",
    "link": "https://handwerk.com/politik-und-wirtschaft/mutterschutz-was-die-bundesfamilienministerin-plant",
    "quelle": "handwerk.com",
@@ -677,6 +620,24 @@
    "tun": "",
    "frist": null,
    "gewicht": 1
+  },
+  {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Bäder im denkmalgeschützten Grandhotel: Abdichtung, Wärme, Licht",
@@ -718,24 +679,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "ChatGPT, Claude oder Copilot? So treffen Sie die richtige Entscheidung",
    "link": "https://www.impulse.de/organisation/chatgpt-claude-oder-copilot-so-treffen-sie-die-richtige-entscheidung/7645722.html",
    "quelle": "impulse",
@@ -774,22 +717,22 @@
    "gewicht": 1
   },
   {
-   "titel": "Baugeld in der Krise: Wann Geschäftsführer strafbar werden",
-   "link": "https://www.bauprofessor.de/news/baugeld-in-der-krise-wann-geschaeftsfuehrer-strafbar-werden/",
-   "quelle": "bauprofessor",
-   "bereich": "Normen & Baurecht",
-   "datum": "2026-11-17T08:00:00+00:00",
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Als Geschäftsführer haftest du persönlich, wenn du in der Krise Bauforderungen oder Sozialabgaben falsch behandelst.",
-   "tun": "Lass dich bei Zahlungsengpässen frühzeitig anwaltlich beraten.",
-   "frist": null,
-   "gewicht": 3
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Jahresrückblick 2026: Neue und mehr Testsieger bei der „Stromspeicher-Inspektion“ 2026: Fox ESS, SMA, SAX Power, Kostal und BYD überzeugen mit hoher Effizienz",
@@ -809,24 +752,6 @@
    "tun": "Vergleiche Testergebnisse bei der nächsten Speicher-Empfehlung.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "VOB Teil B in der Praxis",
@@ -885,6 +810,24 @@
    "gewicht": 2
   },
   {
+   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
+   "link": "https://iph-academy.learningsuite.io/student/event-plan",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Mitarbeiterbindung: Wie Vorsorgeangebote von R+V die Arbeitgeberattraktivität stärken",
    "link": "https://www.impulse.de/personal/mitarbeiterbindung-im-fachkraeftemangel-wie-vorsorgeangebote-von-rv-die-arbeitgeberattraktivitaet-staerken/7645658.html",
    "quelle": "impulse",
@@ -901,24 +844,6 @@
    "tun": "Vergleiche Angebote für betriebliche Vorsorge mit deinem Versicherer.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
-   "link": "https://iph-academy.learningsuite.io/student/courses",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Jahresrückblick 2026: Bundesnetzagentur leitet 77 Verfahren wegen Versäumnissen beim Smart-Meter-Rollout ein",
@@ -979,6 +904,24 @@
    "gewicht": 2
   },
   {
+   "titel": "KI-Werkstatt im neuen Look: alle Skills, Agenten und Workflows überarbeitet",
+   "link": "https://iph-academy.learningsuite.io/student/courses",
+   "quelle": "IPH Academy",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Generation Alpha: Digitale Profis mit Angst vor Fehlern im Real Life",
    "link": "https://www.handwerk-magazin.de/generation-alpha-digitale-profis-mit-grosser-angst-vor-fehlern-im-richtigen-leben-354694/",
    "quelle": "handwerk magazin",
@@ -996,24 +939,6 @@
    "tun": "Passe Ausbildungsmethoden an digitale Stärken und Praxisängste an.",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "VEFK und Betriebsleiter: Kein Automatismus",
@@ -1071,6 +996,24 @@
    "gewicht": 1
   },
   {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
+  },
+  {
    "titel": "Meisterprämie in Niedersachsen bis 2032 verlängert",
    "link": "https://handwerk.com/politik-und-wirtschaft/meisterpraemie-in-niedersachsen-bis-2032-verlaengert",
    "quelle": "handwerk.com",
@@ -1088,24 +1031,6 @@
    "tun": "Informiere dich über die aktuelle Antragsfrist bei der zuständigen Stelle.",
    "frist": null,
    "gewicht": 2
-  },
-  {
-   "titel": "Fragestunde jeden Freitag, 9–10 Uhr: Bring deine KI-Frage mit",
-   "link": "https://iph-academy.learningsuite.io/student/event-plan",
-   "quelle": "IPH Academy",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Abdichtung im Bad: 8 Hersteller nennen die Schwachstellen",
