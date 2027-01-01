@@ -1,6 +1,6 @@
 {
- "stand": "2027-01-01T06:56+00:00",
- "anzahl": 53,
+ "stand": "2027-01-01T16:42+00:00",
+ "anzahl": 51,
  "gewerke": [
   "Alle Gewerke",
   "Sanitär/Heizung/Klima (SHK)",
@@ -40,18 +40,18 @@
    "tun": "Prüfe Lizenzbedarf und Kosten rechtzeitig vor Januar 2027."
   },
   {
+   "titel": "E-Rechnung: Wichtige Fristen und Stichtage",
+   "link": "https://www.handwerksblatt.de/themen-specials/die-e-rechnung-wird-pflicht-tipps-fuer-handwerksbetriebe/die-e-rechnung-pflichten-und-stichtage-im-ueberblick-1",
+   "quelle": "handwerksblatt",
+   "frist": "2027-01-01",
+   "tun": "Kläre mit Steuerberater, welche E-Rechnungs-Pflicht für dich wann gilt."
+  },
+  {
    "titel": "Diese Branchenmindestlöhne gelten 2027 im Handwerk",
    "link": "https://handwerk.com/politik-und-wirtschaft/diese-branchenmindestloehne-gelten-2027-im-handwerk",
    "quelle": "handwerk.com",
    "frist": "2027-01-01",
    "tun": "Prüfe Löhne und Tarife auf die neuen Mindestsätze."
-  },
-  {
-   "titel": "Bund beendet Förderung für E-Lastenräder vorzeitig",
-   "link": "https://www.handwerksblatt.de/betriebsfuehrung/bund-beendet-foerderung-fuer-e-lastenraeder-vorzeitig",
-   "quelle": "handwerksblatt",
-   "frist": "2027-01-15",
-   "tun": "Stelle Förderantrag jetzt, falls Anschaffung geplant ist."
   },
   {
    "titel": "Inklusion im Handwerk: Betriebe können 5.000 Euro gewinnen",
@@ -70,22 +70,21 @@
  ],
  "news": [
   {
-   "titel": "Dauergerüstanker für neue Fassadenkonstruktionen",
-   "link": "https://allgemeinebauzeitung.de/dauergeruestanker-fuer-neue-fassadenkonstruktionen-abz/",
-   "quelle": "Allgemeine Bauzeitung",
-   "bereich": "Bau",
-   "datum": "2027-01-01T05:00:00+00:00",
+   "titel": "Transporter-Trends: Antrieb, Service, Aufbauten – alles wird anders",
+   "link": "https://www.handwerk-magazin.de/transporter-trends-antrieb-service-aufbauten-alles-wird-anders-352405/",
+   "quelle": "handwerk magazin",
+   "bereich": "Handwerk",
+   "datum": "2027-01-01T09:00:00+00:00",
    "gewerke": [
-    "Gerüstbau",
-    "Stuckateur/Fassade"
+    "Alle Gewerke"
    ],
    "rollen": [
     "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
+    "Büro/Kalkulation"
    ],
-   "thema": "Normen & Technik",
-   "was": "DIBt-zugelassenes Dauergerüstanker-System bietet neue Optionen für Fassadenbefestigung und -begrünung.",
-   "tun": "Prüfe das System für anstehende Fassadenprojekte mit Begrünung.",
+   "thema": "Markt",
+   "was": "Beim nächsten Fahrzeugkauf ändern sich Antriebsarten, Service-Modelle und Aufbauoptionen spürbar.",
+   "tun": "Vergleiche vor der nächsten Anschaffung neue Antriebs- und Aufbauoptionen.",
    "frist": null,
    "gewicht": 1
   },
@@ -184,6 +183,26 @@
    "gewicht": 2
   },
   {
+   "titel": "Dauergerüstanker für neue Fassadenkonstruktionen",
+   "link": "https://allgemeinebauzeitung.de/dauergeruestanker-fuer-neue-fassadenkonstruktionen-abz/",
+   "quelle": "Allgemeine Bauzeitung",
+   "bereich": "Bau",
+   "datum": "2027-01-01T05:00:00+00:00",
+   "gewerke": [
+    "Gerüstbau",
+    "Stuckateur/Fassade"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
+   ],
+   "thema": "Normen & Technik",
+   "was": "DIBt-zugelassenes Dauergerüstanker-System bietet neue Optionen für Fassadenbefestigung und -begrünung.",
+   "tun": "Prüfe das System für anstehende Fassadenprojekte mit Begrünung.",
+   "frist": null,
+   "gewicht": 1
+  },
+  {
    "titel": "Expertenkommission Energiewende skeptischer bei regenerativem Strom",
    "link": "https://www.solarserver.de/2026/12/31/expertenkommission-energiewende-skeptischer-bei-regenerativem-strom/",
    "quelle": "Solarserver",
@@ -200,24 +219,6 @@
    "thema": "Markt",
    "was": "Die Energiewende-Kommission sieht Nachholbedarf bei Netzausbau und Wasserstoff – das beeinflusst künftige Förder- und Investitionsentscheidungen.",
    "tun": "",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "Ab in den Norden! Auslandspraktikum in Ålesund (Norwegen)",
-   "link": "https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-munster/ab-in-den-norden-auslandspraktikum-in-alesund-norwegen",
-   "quelle": "handwerksblatt",
-   "bereich": "Handwerk",
-   "datum": "2026-12-30T11:04:36+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Ausbildung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Azubis können über die Handwerkskammer Münster ein Auslandspraktikum in Norwegen machen.",
-   "tun": "Informiere Azubis über das Austauschprogramm der Handwerkskammer.",
    "frist": null,
    "gewicht": 1
   },
@@ -357,6 +358,25 @@
    ]
   },
   {
+   "titel": "E-Rechnung: Wichtige Fristen und Stichtage",
+   "link": "https://www.handwerksblatt.de/themen-specials/die-e-rechnung-wird-pflicht-tipps-fuer-handwerksbetriebe/die-e-rechnung-pflichten-und-stichtage-im-ueberblick-1",
+   "quelle": "handwerksblatt",
+   "bereich": "Handwerk",
+   "datum": "2026-12-31T23:01:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Recht & Pflichten",
+   "was": "Ab 2027 wird die E-Rechnungspflicht je nach Umsatz gestaffelt scharf geschaltet, Buchhaltung muss umgestellt sein.",
+   "tun": "Kläre mit Steuerberater, welche E-Rechnungs-Pflicht für dich wann gilt.",
+   "frist": "2027-01-01",
+   "gewicht": 3
+  },
+  {
    "titel": "Effizienzklasse A durch Wärmepumpen im Mehrfamilienhaus",
    "link": "https://www.pv-magazine.de/2026/12/31/effizienzklasse-a-durch-waermepumpen-im-mehrfamilienhaus/",
    "quelle": "pv magazine",
@@ -373,45 +393,6 @@
    "thema": "Förderung",
    "was": "Wärmepumpen-Umrüstung im Mehrfamilienhaus lohnt sich trotz sinkender Förderung, wenn man jetzt handelt statt abzuwarten.",
    "tun": "Plane Mehrfamilienhaus-Projekte jetzt, bevor Förderung weiter sinkt.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
-   "titel": "Baustellen 2027: Überblick zur Verkehrslage und Infoveranstaltung",
-   "link": "https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-trier/baustellen-2027-ueberblick-zur-verkehrslage-und-infoveranstaltung",
-   "quelle": "handwerksblatt",
-   "bereich": "Handwerk",
-   "datum": "2026-12-30T10:55:12+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Markt",
-   "was": "Die Handwerkskammer Trier informiert über Verkehrsbehinderungen 2027, die Baustellenlogistik und Anfahrten betreffen können.",
-   "tun": "Plane Anfahrtswege und Lieferzeiten anhand der Infoveranstaltung.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "VOB: 40 Prozent herausholen statt nur die Fünf-Prozent-Pauschale",
-   "link": "https://www.handwerk-magazin.de/vob-gekuendigt-wegen-schlechter-planung-warum-fuenf-prozent-zu-wenig-sind-354249/",
-   "quelle": "handwerk magazin",
-   "bereich": "Handwerk",
-   "datum": "2026-12-29T09:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "VOB & Verträge",
-   "was": "Bei Kündigung wegen mangelhafter Planung des AG kannst du oft mehr als die Fünf-Prozent-Pauschale durchsetzen.",
-   "tun": "Prüfe bei Kündigung die tatsächliche Schadenshöhe statt Pauschale zu akzeptieren.",
    "frist": null,
    "gewicht": 2
   },
@@ -436,24 +417,6 @@
    "gewicht": 1
   },
   {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
-  },
-  {
    "titel": "Diese Branchenmindestlöhne gelten 2027 im Handwerk",
    "link": "https://handwerk.com/politik-und-wirtschaft/diese-branchenmindestloehne-gelten-2027-im-handwerk",
    "quelle": "handwerk.com",
@@ -471,6 +434,24 @@
    "tun": "Prüfe Löhne und Tarife auf die neuen Mindestsätze.",
    "frist": "2027-01-01",
    "gewicht": 3
+  },
+  {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Smart Home nachrüsten: Worauf es bei der Planung ankommt",
@@ -507,6 +488,25 @@
    "thema": "Personal & Ausbildung",
    "was": "Weniger bestandene Prüfungen bei Parkettlegern zeigen anhaltenden Fachkräftemangel im Bodenhandwerk.",
    "tun": "Prüfe eigene Ausbildungsplätze und Azubi-Werbung für Boden-/Estrichleger.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Zahlungsverzug bremst Betriebe aus",
+   "link": "https://www.handwerksblatt.de/betriebsfuehrung/zahlungsmoral-stagniert-zahlungsverzug-bremst-betriebe-aus",
+   "quelle": "handwerksblatt",
+   "bereich": "Handwerk",
+   "datum": "2026-12-31T23:01:00+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Markt",
+   "was": "Zahlungsfristen werden länger – deine Liquidität kann darunter leiden, besonders bei kleinen Aufträgen.",
+   "tun": "Prüfe dein Mahnwesen und vereinbare kürzere Zahlungsziele in neuen Verträgen.",
    "frist": null,
    "gewicht": 2
   },
@@ -548,22 +548,24 @@
    ]
   },
   {
-   "titel": "Toyota Hilux BEV: E-Pick-up mit Allrad-Antrieb und wenig Reichweite",
-   "link": "https://www.handwerk-magazin.de/toyota-hilux-bev-e-pick-up-mit-allrad-antrieb-und-wenig-reichweite-353253/",
+   "titel": "VOB: 40 Prozent herausholen statt nur die Fünf-Prozent-Pauschale",
+   "link": "https://www.handwerk-magazin.de/vob-gekuendigt-wegen-schlechter-planung-warum-fuenf-prozent-zu-wenig-sind-354249/",
    "quelle": "handwerk magazin",
    "bereich": "Handwerk",
-   "datum": "2026-12-28T09:00:00+00:00",
+   "datum": "2026-12-29T09:00:00+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung"
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
    ],
-   "thema": "Markt",
-   "was": "E-Pick-ups wie der Hilux BEV machen Spaß, reichen für viele Baustellen-Einsätze aber reichweitenmäßig noch nicht.",
-   "tun": "Prüfe Reichweite und Einsatzprofil vor dem Umstieg auf E-Pick-ups.",
+   "thema": "VOB & Verträge",
+   "was": "Bei Kündigung wegen mangelhafter Planung des AG kannst du oft mehr als die Fünf-Prozent-Pauschale durchsetzen.",
+   "tun": "Prüfe bei Kündigung die tatsächliche Schadenshöhe statt Pauschale zu akzeptieren.",
    "frist": null,
-   "gewicht": 1
+   "gewicht": 2
   },
   {
    "titel": "Neue Schulungen 2027 der Schell Akademie",
@@ -679,40 +681,39 @@
    "gewicht": 1
   },
   {
-   "titel": "ChatGPT, Claude oder Copilot? So treffen Sie die richtige Entscheidung",
-   "link": "https://www.impulse.de/organisation/chatgpt-claude-oder-copilot-so-treffen-sie-die-richtige-entscheidung/7645722.html",
-   "quelle": "impulse",
-   "bereich": "Unternehmer",
-   "datum": "2026-12-18T15:00:00+00:00",
+   "titel": "Jahresrückblick 2026: Neue und mehr Testsieger bei der „Stromspeicher-Inspektion“ 2026: Fox ESS, SMA, SAX Power, Kostal und BYD überzeugen mit hoher Effizienz",
+   "link": "https://www.pv-magazine.de/2026/12/31/neue-und-mehr-testsieger-bei-der-stromspeicher-inspektion-2026-fox-ess-sma-sax-power-kostal-und-byd-ueberzeugen-mit-hoher-effizienz/",
+   "quelle": "pv magazine",
+   "bereich": "Photovoltaik",
+   "datum": "2026-12-31T10:13:00+00:00",
+   "gewerke": [
+    "Photovoltaik/Solartechnik"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Preise & Material",
+   "was": "Aktuelle Testsieger bei Speichern helfen dir, Kunden effiziente und zuverlässige Produkte zu empfehlen.",
+   "tun": "Vergleiche Testergebnisse bei der nächsten Speicher-Empfehlung.",
+   "frist": null,
+   "gewicht": 2
+  },
+  {
+   "titel": "Ab in den Norden! Auslandspraktikum in Ålesund (Norwegen)",
+   "link": "https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-munster/ab-in-den-norden-auslandspraktikum-in-alesund-norwegen",
+   "quelle": "handwerksblatt",
+   "bereich": "Handwerk",
+   "datum": "2026-12-30T11:04:36+00:00",
    "gewerke": [
     "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
+    "Ausbildung"
    ],
-   "thema": "KI & Digitales",
-   "was": "Die Wahl des KI-Tools hängt davon ab, ob es auf eure Firmendaten zugreifen soll oder nur allgemein helfen muss.",
-   "tun": "Vergleiche Copilot mit ChatGPT für eure internen Abläufe und Datenanbindung.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "Schöck übernimmt Philippgruppe zum 1. Januar 2027",
-   "link": "https://www.bft-international.com/de/news/schoeck-uebernimmt-philippgruppe-zum-1-januar-2027-4466279.html",
-   "quelle": "BFT",
-   "bereich": "Bau",
-   "datum": "2026-12-18T09:20:24+00:00",
-   "gewerke": [
-    "Hochbau/Rohbau"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
-   ],
-   "thema": "Markt",
-   "was": "Übernahme der Philippgruppe durch Schöck kann Produktverfügbarkeit und Ansprechpartner bei Bewehrungstechnik ändern.",
-   "tun": "Kläre mit deinem Lieferanten, ob sich Bestellwege oder Konditionen ändern.",
+   "thema": "Personal & Ausbildung",
+   "was": "Azubis können über die Handwerkskammer Münster ein Auslandspraktikum in Norwegen machen.",
+   "tun": "Informiere Azubis über das Austauschprogramm der Handwerkskammer.",
    "frist": null,
    "gewicht": 1
   },
@@ -735,23 +736,22 @@
    ]
   },
   {
-   "titel": "Jahresrückblick 2026: Neue und mehr Testsieger bei der „Stromspeicher-Inspektion“ 2026: Fox ESS, SMA, SAX Power, Kostal und BYD überzeugen mit hoher Effizienz",
-   "link": "https://www.pv-magazine.de/2026/12/31/neue-und-mehr-testsieger-bei-der-stromspeicher-inspektion-2026-fox-ess-sma-sax-power-kostal-und-byd-ueberzeugen-mit-hoher-effizienz/",
-   "quelle": "pv magazine",
-   "bereich": "Photovoltaik",
-   "datum": "2026-12-31T10:13:00+00:00",
+   "titel": "Toyota Hilux BEV: E-Pick-up mit Allrad-Antrieb und wenig Reichweite",
+   "link": "https://www.handwerk-magazin.de/toyota-hilux-bev-e-pick-up-mit-allrad-antrieb-und-wenig-reichweite-353253/",
+   "quelle": "handwerk magazin",
+   "bereich": "Handwerk",
+   "datum": "2026-12-28T09:00:00+00:00",
    "gewerke": [
-    "Photovoltaik/Solartechnik"
+    "Alle Gewerke"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Büro/Kalkulation"
+    "Inhaber/Geschäftsführung"
    ],
-   "thema": "Preise & Material",
-   "was": "Aktuelle Testsieger bei Speichern helfen dir, Kunden effiziente und zuverlässige Produkte zu empfehlen.",
-   "tun": "Vergleiche Testergebnisse bei der nächsten Speicher-Empfehlung.",
+   "thema": "Markt",
+   "was": "E-Pick-ups wie der Hilux BEV machen Spaß, reichen für viele Baustellen-Einsätze aber reichweitenmäßig noch nicht.",
+   "tun": "Prüfe Reichweite und Einsatzprofil vor dem Umstieg auf E-Pick-ups.",
    "frist": null,
-   "gewicht": 2
+   "gewicht": 1
   },
   {
    "titel": "VOB Teil B in der Praxis",
@@ -828,24 +828,6 @@
    ]
   },
   {
-   "titel": "Mitarbeiterbindung: Wie Vorsorgeangebote von R+V die Arbeitgeberattraktivität stärken",
-   "link": "https://www.impulse.de/personal/mitarbeiterbindung-im-fachkraeftemangel-wie-vorsorgeangebote-von-rv-die-arbeitgeberattraktivitaet-staerken/7645658.html",
-   "quelle": "impulse",
-   "bereich": "Unternehmer",
-   "datum": "2026-12-18T10:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Zuschüsse zu Betriebsrente oder Gesundheitsvorsorge können Mitarbeiter im Betrieb halten.",
-   "tun": "Vergleiche Angebote für betriebliche Vorsorge mit deinem Versicherer.",
-   "frist": null,
-   "gewicht": 2
-  },
-  {
    "titel": "Jahresrückblick 2026: Bundesnetzagentur leitet 77 Verfahren wegen Versäumnissen beim Smart-Meter-Rollout ein",
    "link": "https://www.pv-magazine.de/2026/12/31/jahresrueckblick-2026-bundesnetzagentur-leitet-77-verfahren-wegen-versaeumnissen-beim-smart-meter-rollout-ein/",
    "quelle": "pv magazine",
@@ -864,6 +846,25 @@
    "tun": "Prüfe den Stand eurer Pflichteinbaufälle und hole Rückstände auf.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Baustellen 2027: Überblick zur Verkehrslage und Infoveranstaltung",
+   "link": "https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-trier/baustellen-2027-ueberblick-zur-verkehrslage-und-infoveranstaltung",
+   "quelle": "handwerksblatt",
+   "bereich": "Handwerk",
+   "datum": "2026-12-30T10:55:12+00:00",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation"
+   ],
+   "thema": "Markt",
+   "was": "Die Handwerkskammer Trier informiert über Verkehrsbehinderungen 2027, die Baustellenlogistik und Anfahrten betreffen können.",
+   "tun": "Plane Anfahrtswege und Lieferzeiten anhand der Infoveranstaltung.",
+   "frist": null,
+   "gewicht": 1
   },
   {
    "titel": "Fraunhofer ISE: Preissimulator zeigt Einfluß von Batteriespeichern",
@@ -886,21 +887,22 @@
    "gewicht": 1
   },
   {
-   "titel": "Bund beendet Förderung für E-Lastenräder vorzeitig",
-   "link": "https://www.handwerksblatt.de/betriebsfuehrung/bund-beendet-foerderung-fuer-e-lastenraeder-vorzeitig",
-   "quelle": "handwerksblatt",
-   "bereich": "Handwerk",
-   "datum": "2026-12-29T10:13:00+00:00",
+   "titel": "VEFK und Betriebsleiter: Kein Automatismus",
+   "link": "https://www.elektro.net/130245/vefk-und-betriebsleiter-kein-automatismus/",
+   "quelle": "elektro.net",
+   "bereich": "Elektro",
+   "datum": "2026-12-23T07:00:00+00:00",
    "gewerke": [
-    "Alle Gewerke"
+    "Elektro"
    ],
    "rollen": [
-    "Inhaber/Geschäftsführung"
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung"
    ],
-   "thema": "Förderung",
-   "was": "Zuschuss für E-Lastenräder im Betrieb läuft vorzeitig aus, Anträge nur noch kurz möglich.",
-   "tun": "Stelle Förderantrag jetzt, falls Anschaffung geplant ist.",
-   "frist": "2027-01-15",
+   "thema": "Recht & Pflichten",
+   "was": "Betriebsleiter und VEFK sind rechtlich getrennte Rollen mit unterschiedlicher Verantwortung – nicht automatisch dieselbe Person.",
+   "tun": "Kläre schriftlich, wer VEFK-Aufgaben und wer Betriebsleiterpflichten trägt.",
+   "frist": null,
    "gewicht": 2
   },
   {
@@ -920,44 +922,6 @@
     "Monteur/Facharbeiter",
     "Ausbildung"
    ]
-  },
-  {
-   "titel": "Generation Alpha: Digitale Profis mit Angst vor Fehlern im Real Life",
-   "link": "https://www.handwerk-magazin.de/generation-alpha-digitale-profis-mit-grosser-angst-vor-fehlern-im-richtigen-leben-354694/",
-   "quelle": "handwerk magazin",
-   "bereich": "Handwerk",
-   "datum": "2026-12-25T09:00:00+00:00",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Ausbildung"
-   ],
-   "thema": "Personal & Ausbildung",
-   "was": "Die neue Azubi-Generation ist digital affin, aber unsicher im praktischen Tun – das beeinflusst Ausbildungsansätze.",
-   "tun": "Passe Ausbildungsmethoden an digitale Stärken und Praxisängste an.",
-   "frist": null,
-   "gewicht": 1
-  },
-  {
-   "titel": "VEFK und Betriebsleiter: Kein Automatismus",
-   "link": "https://www.elektro.net/130245/vefk-und-betriebsleiter-kein-automatismus/",
-   "quelle": "elektro.net",
-   "bereich": "Elektro",
-   "datum": "2026-12-23T07:00:00+00:00",
-   "gewerke": [
-    "Elektro"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung"
-   ],
-   "thema": "Recht & Pflichten",
-   "was": "Betriebsleiter und VEFK sind rechtlich getrennte Rollen mit unterschiedlicher Verantwortung – nicht automatisch dieselbe Person.",
-   "tun": "Kläre schriftlich, wer VEFK-Aufgaben und wer Betriebsleiterpflichten trägt.",
-   "frist": null,
-   "gewicht": 2
   },
   {
    "titel": "ZVSHK stellt Qualitätszeichen ein",
@@ -994,24 +958,6 @@
    "tun": "",
    "frist": null,
    "gewicht": 1
-  },
-  {
-   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
-   "link": "https://www.youtube.com/@institutperspektivehandwerk",
-   "quelle": "IPH Podcast",
-   "aktiv": true,
-   "bereich": "IPH",
-   "thema": "IPH",
-   "gewerke": [
-    "Alle Gewerke"
-   ],
-   "rollen": [
-    "Inhaber/Geschäftsführung",
-    "Projektleitung/Bauleitung",
-    "Büro/Kalkulation",
-    "Monteur/Facharbeiter",
-    "Ausbildung"
-   ]
   },
   {
    "titel": "Meisterprämie in Niedersachsen bis 2032 verlängert",
@@ -1051,6 +997,24 @@
    "tun": "Prüfe Ecken, Abläufe und Bewegungsfugen vor dem Belegen.",
    "frist": null,
    "gewicht": 2
+  },
+  {
+   "titel": "Tragwerk-Podcast auf YouTube: KI im Handwerk ohne Schönfärberei",
+   "link": "https://www.youtube.com/@institutperspektivehandwerk",
+   "quelle": "IPH Podcast",
+   "aktiv": true,
+   "bereich": "IPH",
+   "thema": "IPH",
+   "gewerke": [
+    "Alle Gewerke"
+   ],
+   "rollen": [
+    "Inhaber/Geschäftsführung",
+    "Projektleitung/Bauleitung",
+    "Büro/Kalkulation",
+    "Monteur/Facharbeiter",
+    "Ausbildung"
+   ]
   },
   {
    "titel": "Effizientere Wärmepumpen können Netzausbau begrenzen",
